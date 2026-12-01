@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>学習実験ダッシュボード</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./public.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div><p>GAKUMAS AI · Phase 8-A2a</p><h1>学習実験ダッシュボード</h1></div>
+    <div>最終更新 <time id="updated">—</time></div>
+  </header>
+  <main>
+    <nav class="downloads" aria-label="分析用データ">
+      <a href="./data/experiments.json">実験データ JSON</a>
+      <a href="./data/evaluations.csv">評価 CSV</a>
+      <a href="./data/behavior.csv">行動傾向 CSV</a>
+      <a href="./README.md">データ仕様</a>
+    </nav>
+    <p id="message" role="status">実験データを読み込み中です。</p>
+    <section id="dashboard" hidden>
+      <article>
+        <h2>実験一覧</h2>
+        <div id="experiments"></div>
+        <div class="fields">
+          <label>表示する実験<select id="experiment"></select></label>
+          <label>方策<select id="policy"></select></label>
+        </div>
+      </article>
+      <article>
+        <h2>学習曲線・Phase 7 比較</h2>
+        <p id="comparison-note" class="muted"></p>
+        <div id="local-curve"></div>
+        <div id="curve"></div>
+        <details><summary>曲線の数値</summary><div id="points"></div></details>
+      </article>
+      <article><h2>評価指標</h2><div id="metrics"></div></article>
+      <article>
+        <h2>行動傾向</h2>
+        <p class="muted">育成の週別集計です。合法候補数は行動カテゴリ内で候補ごとに数えます。</p>
+        <div id="behavior"></div>
+      </article>
+    </section>
+    <noscript>表示には JavaScript が必要です。上のリンクからデータを取得できます。</noscript>
+  </main>
+</body>
+</html>
