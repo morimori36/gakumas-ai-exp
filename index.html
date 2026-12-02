@@ -10,7 +10,7 @@
 </head>
 <body>
   <header class="bar">
-    <div><p>GAKUMAS AI · Phase 8-A2a</p><h1>学習実験ダッシュボード</h1></div>
+    <div><p>GAKUMAS AI · Phase 8-A2b</p><h1>学習実験ダッシュボード</h1></div>
     <div>最終更新 <time id="updated">—</time></div>
   </header>
   <main>
@@ -28,20 +28,41 @@
         <div class="fields">
           <label>表示する実験<select id="experiment"></select></label>
           <label>方策<select id="policy"></select></label>
+          <label>比較する実験<select id="peer"></select></label>
         </div>
       </article>
       <article>
-        <h2>学習曲線・Phase 7 比較</h2>
+        <h2>学習曲線・実験比較</h2>
         <p id="comparison-note" class="muted"></p>
-        <div id="local-curve"></div>
         <div id="curve"></div>
         <details><summary>曲線の数値</summary><div id="points"></div></details>
       </article>
-      <article><h2>評価指標</h2><div id="metrics"></div></article>
+      <article><h2>検証評価・履歴</h2><div id="metrics"></div></article>
+      <article>
+        <h2>共通試行の対応差</h2>
+        <p class="muted">各試行で、選択した実験の得点から比較元の得点を引きます。</p>
+        <div id="pairs"></div>
+      </article>
+      <article><h2>最終テスト</h2><p class="muted">方策を選んだ後の確認結果です。</p><div id="holdout"></div></article>
+      <article>
+        <h2>実験記録・学習診断</h2>
+        <div id="run-details"></div>
+        <details><summary>PPO設定と直近の更新指標</summary><div id="ppo-settings"></div><div id="ppo"></div></details>
+      </article>
       <article>
         <h2>行動傾向</h2>
-        <p class="muted">育成の週別集計です。合法候補数は行動カテゴリ内で候補ごとに数えます。</p>
+        <div class="fields">
+          <label>保存点<select id="checkpoint"></select></label>
+          <label>ケース<select id="behavior-case"></select></label>
+        </div>
+        <p class="muted">育成の予定選択を集計します。Phase 7と旧公開結果のレッスンは属性を合算しています。</p>
         <div id="behavior"></div>
+      </article>
+      <article>
+        <h2>成功・失敗の代表事例</h2>
+        <p class="muted">標準評価を優先した検証評価から、上のケースの例を表示します。</p>
+        <p class="muted">代表事例から、行動の発生率や因果関係を直接推定することはできません。</p>
+        <div id="examples"></div>
       </article>
     </section>
     <noscript>表示には JavaScript が必要です。上のリンクからデータを取得できます。</noscript>

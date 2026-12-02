@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-01T10:38:09+00:00",
+  "schema_version": 2,
+  "updated_at": "2026-12-02T00:03:21+00:00",
   "experiments": [
     {
       "id": "phase-7",
@@ -36,7 +36,10 @@
       "max": 13507,
       "pass_rate": 1.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -53,7 +56,10 @@
       "max": 12408,
       "pass_rate": 0.5286458333333334,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -70,7 +76,10 @@
       "max": 13796,
       "pass_rate": 1.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -87,7 +96,10 @@
       "max": 12597,
       "pass_rate": 0.5442708333333334,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -104,7 +116,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -121,7 +136,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -138,7 +156,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -155,7 +176,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -172,7 +196,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -189,7 +216,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -206,7 +236,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -223,7 +256,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -240,7 +276,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -257,7 +296,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -274,7 +316,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "phase-7",
@@ -291,7 +336,10 @@
       "max": null,
       "pass_rate": null,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -308,7 +356,10 @@
       "max": 0,
       "pass_rate": 0.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -325,7 +376,10 @@
       "max": 0,
       "pass_rate": 0.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -342,7 +396,10 @@
       "max": 0,
       "pass_rate": 0.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -359,7 +416,10 @@
       "max": 8689,
       "pass_rate": 0.5,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -376,7 +436,10 @@
       "max": 8345,
       "pass_rate": 0.5,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -393,7 +456,10 @@
       "max": 0,
       "pass_rate": 0.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -410,7 +476,10 @@
       "max": 9680,
       "pass_rate": 1.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -427,7 +496,10 @@
       "max": 8689,
       "pass_rate": 0.5,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -444,7 +516,10 @@
       "max": 0,
       "pass_rate": 0.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -461,7 +536,10 @@
       "max": 12206,
       "pass_rate": 0.5,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -478,7 +556,10 @@
       "max": 9415,
       "pass_rate": 0.5,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -495,7 +576,10 @@
       "max": 12319,
       "pass_rate": 0.5,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -512,7 +596,10 @@
       "max": 0,
       "pass_rate": 0.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -529,7 +616,10 @@
       "max": 9957,
       "pass_rate": 0.5,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -546,7 +636,10 @@
       "max": 0,
       "pass_rate": 0.0,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     },
     {
       "experiment": "experiment-01",
@@ -563,7 +656,10 @@
       "max": 9712,
       "pass_rate": 0.5,
       "clear_rate": null,
-      "perfect_rate": null
+      "perfect_rate": null,
+      "cohort": null,
+      "threshold": null,
+      "threshold_rate": null
     }
   ],
   "behavior": [
@@ -575,7 +671,10 @@
       "week": 1,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -585,7 +684,10 @@
       "week": 2,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -595,7 +697,10 @@
       "week": 3,
       "action": "supply",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -605,7 +710,10 @@
       "week": 4,
       "action": "consult",
       "selected": 126,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -615,7 +723,10 @@
       "week": 4,
       "action": "outing",
       "selected": 258,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -625,7 +736,10 @@
       "week": 5,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -635,7 +749,10 @@
       "week": 6,
       "action": "supply",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -645,7 +762,10 @@
       "week": 7,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -655,7 +775,10 @@
       "week": 9,
       "action": "outing",
       "selected": 150,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -665,7 +788,10 @@
       "week": 9,
       "action": "supply",
       "selected": 234,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -675,7 +801,10 @@
       "week": 10,
       "action": "class",
       "selected": 346,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -685,7 +814,10 @@
       "week": 10,
       "action": "outing",
       "selected": 37,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -695,7 +827,10 @@
       "week": 10,
       "action": "rest",
       "selected": 1,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -705,7 +840,10 @@
       "week": 11,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -715,7 +853,10 @@
       "week": 12,
       "action": "class",
       "selected": 383,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -725,7 +866,10 @@
       "week": 12,
       "action": "outing",
       "selected": 1,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -735,7 +879,10 @@
       "week": 13,
       "action": "supply",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -745,7 +892,10 @@
       "week": 14,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -755,7 +905,10 @@
       "week": 15,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -765,7 +918,10 @@
       "week": 16,
       "action": "consult",
       "selected": 107,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -775,7 +931,10 @@
       "week": 16,
       "action": "supply",
       "selected": 277,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -785,7 +944,10 @@
       "week": 17,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -795,7 +957,10 @@
       "week": 1,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -805,7 +970,10 @@
       "week": 2,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -815,7 +983,10 @@
       "week": 3,
       "action": "outing",
       "selected": 69,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -825,7 +996,10 @@
       "week": 3,
       "action": "supply",
       "selected": 315,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -835,7 +1009,10 @@
       "week": 4,
       "action": "consult",
       "selected": 258,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -845,7 +1022,10 @@
       "week": 4,
       "action": "outing",
       "selected": 126,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -855,7 +1035,10 @@
       "week": 5,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -865,7 +1048,10 @@
       "week": 6,
       "action": "consult",
       "selected": 121,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -875,7 +1061,10 @@
       "week": 6,
       "action": "outing",
       "selected": 29,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -885,7 +1074,10 @@
       "week": 6,
       "action": "rest",
       "selected": 120,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -895,7 +1087,10 @@
       "week": 6,
       "action": "supply",
       "selected": 114,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -905,7 +1100,10 @@
       "week": 7,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -915,7 +1113,10 @@
       "week": 9,
       "action": "consult",
       "selected": 125,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -925,7 +1126,10 @@
       "week": 9,
       "action": "outing",
       "selected": 79,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -935,7 +1139,10 @@
       "week": 9,
       "action": "rest",
       "selected": 95,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -945,7 +1152,10 @@
       "week": 9,
       "action": "supply",
       "selected": 53,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -955,7 +1165,10 @@
       "week": 10,
       "action": "class",
       "selected": 189,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -965,7 +1178,10 @@
       "week": 10,
       "action": "outing",
       "selected": 37,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -975,7 +1191,10 @@
       "week": 10,
       "action": "rest",
       "selected": 126,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -985,7 +1204,10 @@
       "week": 11,
       "action": "lesson",
       "selected": 305,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -995,7 +1217,10 @@
       "week": 11,
       "action": "rest",
       "selected": 47,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1005,7 +1230,10 @@
       "week": 12,
       "action": "class",
       "selected": 145,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1015,7 +1243,10 @@
       "week": 12,
       "action": "outing",
       "selected": 102,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1025,7 +1256,10 @@
       "week": 12,
       "action": "rest",
       "selected": 105,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1035,7 +1269,10 @@
       "week": 13,
       "action": "outing",
       "selected": 131,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1045,7 +1282,10 @@
       "week": 13,
       "action": "rest",
       "selected": 85,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1055,7 +1295,10 @@
       "week": 13,
       "action": "supply",
       "selected": 136,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1065,7 +1308,10 @@
       "week": 14,
       "action": "lesson",
       "selected": 313,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1075,7 +1321,10 @@
       "week": 14,
       "action": "rest",
       "selected": 39,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1085,7 +1334,10 @@
       "week": 15,
       "action": "class",
       "selected": 83,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1095,7 +1347,10 @@
       "week": 15,
       "action": "lesson",
       "selected": 212,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1105,7 +1360,10 @@
       "week": 15,
       "action": "rest",
       "selected": 57,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1115,7 +1373,10 @@
       "week": 16,
       "action": "consult",
       "selected": 100,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1125,7 +1386,10 @@
       "week": 16,
       "action": "outing",
       "selected": 104,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1135,7 +1399,10 @@
       "week": 16,
       "action": "rest",
       "selected": 67,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1145,7 +1412,10 @@
       "week": 16,
       "action": "supply",
       "selected": 81,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1155,7 +1425,10 @@
       "week": 17,
       "action": "lesson",
       "selected": 352,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1165,7 +1438,10 @@
       "week": 1,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1175,7 +1451,10 @@
       "week": 2,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1185,7 +1464,10 @@
       "week": 3,
       "action": "supply",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1195,7 +1477,10 @@
       "week": 4,
       "action": "consult",
       "selected": 126,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1205,7 +1490,10 @@
       "week": 4,
       "action": "outing",
       "selected": 258,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1215,7 +1503,10 @@
       "week": 5,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1225,7 +1516,10 @@
       "week": 6,
       "action": "supply",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1235,7 +1529,10 @@
       "week": 7,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1245,7 +1542,10 @@
       "week": 9,
       "action": "outing",
       "selected": 150,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1255,7 +1555,10 @@
       "week": 9,
       "action": "supply",
       "selected": 234,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1265,7 +1568,10 @@
       "week": 10,
       "action": "class",
       "selected": 364,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1275,7 +1581,10 @@
       "week": 10,
       "action": "outing",
       "selected": 20,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1285,7 +1594,10 @@
       "week": 11,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1295,7 +1607,10 @@
       "week": 12,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1305,7 +1620,10 @@
       "week": 13,
       "action": "supply",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1315,7 +1633,10 @@
       "week": 14,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1325,7 +1646,10 @@
       "week": 15,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1335,7 +1659,10 @@
       "week": 16,
       "action": "consult",
       "selected": 126,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1345,7 +1672,10 @@
       "week": 16,
       "action": "supply",
       "selected": 258,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1355,7 +1685,10 @@
       "week": 17,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1365,7 +1698,10 @@
       "week": 1,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1375,7 +1711,10 @@
       "week": 2,
       "action": "class",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1385,7 +1724,10 @@
       "week": 3,
       "action": "outing",
       "selected": 69,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1395,7 +1737,10 @@
       "week": 3,
       "action": "supply",
       "selected": 315,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1405,7 +1750,10 @@
       "week": 4,
       "action": "consult",
       "selected": 258,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1415,7 +1763,10 @@
       "week": 4,
       "action": "outing",
       "selected": 126,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1425,7 +1776,10 @@
       "week": 5,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1435,7 +1789,10 @@
       "week": 6,
       "action": "consult",
       "selected": 121,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1445,7 +1802,10 @@
       "week": 6,
       "action": "outing",
       "selected": 28,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1455,7 +1815,10 @@
       "week": 6,
       "action": "rest",
       "selected": 113,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1465,7 +1828,10 @@
       "week": 6,
       "action": "supply",
       "selected": 122,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1475,7 +1841,10 @@
       "week": 7,
       "action": "lesson",
       "selected": 384,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1485,7 +1854,10 @@
       "week": 9,
       "action": "consult",
       "selected": 124,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1495,7 +1867,10 @@
       "week": 9,
       "action": "outing",
       "selected": 67,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1505,7 +1880,10 @@
       "week": 9,
       "action": "rest",
       "selected": 99,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1515,7 +1893,10 @@
       "week": 9,
       "action": "supply",
       "selected": 60,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1525,7 +1906,10 @@
       "week": 10,
       "action": "class",
       "selected": 187,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1535,7 +1919,10 @@
       "week": 10,
       "action": "outing",
       "selected": 41,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1545,7 +1932,10 @@
       "week": 10,
       "action": "rest",
       "selected": 122,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1555,7 +1945,10 @@
       "week": 11,
       "action": "lesson",
       "selected": 304,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1565,7 +1958,10 @@
       "week": 11,
       "action": "rest",
       "selected": 46,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1575,7 +1971,10 @@
       "week": 12,
       "action": "class",
       "selected": 146,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1585,7 +1984,10 @@
       "week": 12,
       "action": "outing",
       "selected": 97,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1595,7 +1997,10 @@
       "week": 12,
       "action": "rest",
       "selected": 107,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1605,7 +2010,10 @@
       "week": 13,
       "action": "outing",
       "selected": 138,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1615,7 +2023,10 @@
       "week": 13,
       "action": "rest",
       "selected": 82,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1625,7 +2036,10 @@
       "week": 13,
       "action": "supply",
       "selected": 130,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1635,7 +2049,10 @@
       "week": 14,
       "action": "lesson",
       "selected": 312,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1645,7 +2062,10 @@
       "week": 14,
       "action": "rest",
       "selected": 38,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1655,7 +2075,10 @@
       "week": 15,
       "action": "class",
       "selected": 74,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1665,7 +2088,10 @@
       "week": 15,
       "action": "lesson",
       "selected": 225,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1675,7 +2101,10 @@
       "week": 15,
       "action": "rest",
       "selected": 51,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1685,7 +2114,10 @@
       "week": 16,
       "action": "consult",
       "selected": 99,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1695,7 +2127,10 @@
       "week": 16,
       "action": "outing",
       "selected": 101,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1705,7 +2140,10 @@
       "week": 16,
       "action": "rest",
       "selected": 58,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1715,7 +2153,10 @@
       "week": 16,
       "action": "supply",
       "selected": 92,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "phase-7",
@@ -1725,7 +2166,10 @@
       "week": 17,
       "action": "lesson",
       "selected": 350,
-      "legal": null
+      "legal": null,
+      "scale": null,
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1735,7 +2179,10 @@
       "week": 1,
       "action": "class",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1745,7 +2192,10 @@
       "week": 2,
       "action": "class",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1755,7 +2205,10 @@
       "week": 3,
       "action": "supply",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1765,7 +2218,10 @@
       "week": 4,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1775,7 +2231,10 @@
       "week": 4,
       "action": "outing",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1785,7 +2244,10 @@
       "week": 5,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1795,7 +2257,10 @@
       "week": 6,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1805,7 +2270,10 @@
       "week": 6,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1815,7 +2283,10 @@
       "week": 6,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1825,7 +2296,10 @@
       "week": 6,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1835,7 +2309,10 @@
       "week": 7,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1845,7 +2322,10 @@
       "week": 9,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1855,7 +2335,10 @@
       "week": 9,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1865,7 +2348,10 @@
       "week": 9,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1875,7 +2361,10 @@
       "week": 9,
       "action": "supply",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1885,7 +2374,10 @@
       "week": 10,
       "action": "class",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1895,7 +2387,10 @@
       "week": 10,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1905,7 +2400,10 @@
       "week": 11,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1915,7 +2413,10 @@
       "week": 11,
       "action": "rest",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1925,7 +2426,10 @@
       "week": 12,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1935,7 +2439,10 @@
       "week": 12,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1945,7 +2452,10 @@
       "week": 12,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1955,7 +2465,10 @@
       "week": 13,
       "action": "outing",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1965,7 +2478,10 @@
       "week": 13,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1975,7 +2491,10 @@
       "week": 13,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1985,7 +2504,10 @@
       "week": 14,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -1995,7 +2517,10 @@
       "week": 14,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2005,7 +2530,10 @@
       "week": 15,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2015,7 +2543,10 @@
       "week": 15,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2025,7 +2556,10 @@
       "week": 15,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2035,7 +2569,10 @@
       "week": 16,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2045,7 +2582,10 @@
       "week": 16,
       "action": "outing",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2055,7 +2595,10 @@
       "week": 16,
       "action": "rest",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2065,7 +2608,10 @@
       "week": 16,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2075,7 +2621,10 @@
       "week": 17,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2085,7 +2634,10 @@
       "week": 1,
       "action": "class",
       "selected": 2,
-      "legal": 3
+      "legal": 3,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2095,7 +2647,10 @@
       "week": 2,
       "action": "class",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2105,7 +2660,10 @@
       "week": 3,
       "action": "supply",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2115,7 +2673,10 @@
       "week": 4,
       "action": "consult",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2125,7 +2686,10 @@
       "week": 4,
       "action": "outing",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2135,7 +2699,10 @@
       "week": 5,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2145,7 +2712,10 @@
       "week": 6,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2155,7 +2725,10 @@
       "week": 6,
       "action": "outing",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2165,7 +2738,10 @@
       "week": 6,
       "action": "rest",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2175,7 +2751,10 @@
       "week": 6,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2185,7 +2764,10 @@
       "week": 7,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2195,7 +2777,10 @@
       "week": 9,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2205,7 +2790,10 @@
       "week": 9,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2215,7 +2803,10 @@
       "week": 9,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2225,7 +2816,10 @@
       "week": 9,
       "action": "supply",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2235,7 +2829,10 @@
       "week": 10,
       "action": "class",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2245,7 +2842,10 @@
       "week": 10,
       "action": "outing",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2255,7 +2855,10 @@
       "week": 10,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2265,7 +2868,10 @@
       "week": 11,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2275,7 +2881,10 @@
       "week": 11,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2285,7 +2894,10 @@
       "week": 12,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2295,7 +2907,10 @@
       "week": 12,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2305,7 +2920,10 @@
       "week": 12,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2315,7 +2933,10 @@
       "week": 13,
       "action": "outing",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2325,7 +2946,10 @@
       "week": 13,
       "action": "rest",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2335,7 +2959,10 @@
       "week": 13,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2345,7 +2972,10 @@
       "week": 14,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2355,7 +2985,10 @@
       "week": 15,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2365,7 +2998,10 @@
       "week": 15,
       "action": "lesson",
       "selected": 1,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2375,7 +3011,10 @@
       "week": 15,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2385,7 +3024,10 @@
       "week": 16,
       "action": "consult",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2395,7 +3037,10 @@
       "week": 16,
       "action": "outing",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2405,7 +3050,10 @@
       "week": 16,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2415,7 +3063,10 @@
       "week": 16,
       "action": "supply",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2425,7 +3076,10 @@
       "week": 17,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2435,7 +3089,10 @@
       "week": 1,
       "action": "class",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2445,7 +3102,10 @@
       "week": 2,
       "action": "class",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2455,7 +3115,10 @@
       "week": 3,
       "action": "supply",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2465,7 +3128,10 @@
       "week": 4,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2475,7 +3141,10 @@
       "week": 4,
       "action": "outing",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2485,7 +3154,10 @@
       "week": 5,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2495,7 +3167,10 @@
       "week": 6,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2505,7 +3180,10 @@
       "week": 6,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2515,7 +3193,10 @@
       "week": 6,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2525,7 +3206,10 @@
       "week": 6,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2535,7 +3219,10 @@
       "week": 7,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2545,7 +3232,10 @@
       "week": 9,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2555,7 +3245,10 @@
       "week": 9,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2565,7 +3258,10 @@
       "week": 9,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2575,7 +3271,10 @@
       "week": 9,
       "action": "supply",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2585,7 +3284,10 @@
       "week": 10,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2595,7 +3297,10 @@
       "week": 10,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2605,7 +3310,10 @@
       "week": 10,
       "action": "rest",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2615,7 +3323,10 @@
       "week": 11,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2625,7 +3336,10 @@
       "week": 11,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2635,7 +3349,10 @@
       "week": 12,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2645,7 +3362,10 @@
       "week": 12,
       "action": "outing",
       "selected": 1,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2655,7 +3375,10 @@
       "week": 12,
       "action": "rest",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2665,7 +3388,10 @@
       "week": 13,
       "action": "outing",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2675,7 +3401,10 @@
       "week": 13,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2685,7 +3414,10 @@
       "week": 14,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2695,7 +3427,10 @@
       "week": 14,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2705,7 +3440,10 @@
       "week": 15,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2715,7 +3453,10 @@
       "week": 15,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2725,7 +3466,10 @@
       "week": 15,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2735,7 +3479,10 @@
       "week": 16,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2745,7 +3492,10 @@
       "week": 16,
       "action": "outing",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2755,7 +3505,10 @@
       "week": 16,
       "action": "rest",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2765,7 +3518,10 @@
       "week": 16,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2775,7 +3531,10 @@
       "week": 17,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2785,7 +3544,10 @@
       "week": 1,
       "action": "class",
       "selected": 2,
-      "legal": 3
+      "legal": 3,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2795,7 +3557,10 @@
       "week": 2,
       "action": "class",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2805,7 +3570,10 @@
       "week": 3,
       "action": "supply",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2815,7 +3583,10 @@
       "week": 4,
       "action": "consult",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2825,7 +3596,10 @@
       "week": 4,
       "action": "outing",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2835,7 +3609,10 @@
       "week": 5,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2845,7 +3622,10 @@
       "week": 6,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2855,7 +3635,10 @@
       "week": 6,
       "action": "outing",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2865,7 +3648,10 @@
       "week": 6,
       "action": "rest",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2875,7 +3661,10 @@
       "week": 6,
       "action": "supply",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2885,7 +3674,10 @@
       "week": 7,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2895,7 +3687,10 @@
       "week": 9,
       "action": "consult",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2905,7 +3700,10 @@
       "week": 9,
       "action": "outing",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2915,7 +3713,10 @@
       "week": 9,
       "action": "rest",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2925,7 +3726,10 @@
       "week": 9,
       "action": "supply",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2935,7 +3739,10 @@
       "week": 10,
       "action": "class",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2945,7 +3752,10 @@
       "week": 10,
       "action": "outing",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2955,7 +3765,10 @@
       "week": 10,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2965,7 +3778,10 @@
       "week": 11,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2975,7 +3791,10 @@
       "week": 11,
       "action": "rest",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2985,7 +3804,10 @@
       "week": 12,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -2995,7 +3817,10 @@
       "week": 12,
       "action": "outing",
       "selected": 0,
-      "legal": 1
+      "legal": 1,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3005,7 +3830,10 @@
       "week": 12,
       "action": "rest",
       "selected": 2,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3015,7 +3843,10 @@
       "week": 13,
       "action": "outing",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3025,7 +3856,10 @@
       "week": 13,
       "action": "supply",
       "selected": 1,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3035,7 +3869,10 @@
       "week": 14,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3045,7 +3882,10 @@
       "week": 15,
       "action": "class",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3055,7 +3895,10 @@
       "week": 15,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3065,7 +3908,10 @@
       "week": 15,
       "action": "rest",
       "selected": 0,
-      "legal": 2
+      "legal": 2,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3075,7 +3921,10 @@
       "week": 16,
       "action": "consult",
       "selected": 0,
-      "legal": 3
+      "legal": 3,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3085,7 +3934,10 @@
       "week": 16,
       "action": "outing",
       "selected": 0,
-      "legal": 3
+      "legal": 3,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3095,7 +3947,10 @@
       "week": 16,
       "action": "rest",
       "selected": 1,
-      "legal": 3
+      "legal": 3,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3105,7 +3960,10 @@
       "week": 16,
       "action": "supply",
       "selected": 1,
-      "legal": 3
+      "legal": 3,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     },
     {
       "experiment": "experiment-01",
@@ -3115,7 +3973,12 @@
       "week": 17,
       "action": "lesson",
       "selected": 2,
-      "legal": 6
+      "legal": 6,
+      "scale": "standard",
+      "opportunity": "schedule_select",
+      "opportunities": null
     }
-  ]
+  ],
+  "examples": [],
+  "comparisons": []
 }

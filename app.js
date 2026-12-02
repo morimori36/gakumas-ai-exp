@@ -106,7 +106,7 @@ const cases = {
   "prism-model": "虹＋・学習方策", "prism-random": "虹＋・ランダム",
   "rainbow-frozen": "虹・凍結方策", "prism-frozen": "虹＋・凍結方策",
 };
-const actions = { lesson: "レッスン", class: "授業", supply: "支給", consult: "相談", outing: "おでかけ", rest: "休む" };
+const actions = { vocal: "Voレッスン", dance: "Daレッスン", visual: "Viレッスン", lesson: "レッスン", class: "授業", supply: "支給", consult: "相談", outing: "おでかけ", rest: "休む" };
 
 function populate(select, options) {
   select.replaceChildren(...options.map(([value, label]) => {
@@ -128,80 +128,196 @@ function showTable(id, headers, rows) {
   byId(id).replaceChildren(wrapper);
 }
 
-function lastBySeries(rows) {
+const name = (id) => id === "phase-7" ? "Phase 7" : id;
+const scales = { intermediate: "途中", standard: "標準" };
+const states = { completed: "完了", stopped: "停止", interrupted: "中断", failed: "異常終了" };
+const differences = {
+  policy: "方策種別", inputs_sha256: "設定・凍結方策", conditions_sha256: "ステージの入力条件",
+  observation_signature: "観測仕様", engine_files_sha256: "エンジン",
+  code_commit: "コード版", code_changes_sha256: "コードの差分",
+  count: "試行数", seed_start: "評価セット", standard: "評価規模",
+  historical: "Phase 7 の履歴評価", archived: "保存済み公開記録",
+  no_shared_trials: "共通試行なし",
+};
+const metricHeaders = ["実験", "評価", "規模", "ケース", "行動数", "試行数", "平均", "中央値", "95%点",
+  "合格率", "CLEAR率", "PERFECT率", "目標", "目標到達率"];
+const metricValues = (row) => [name(row.experiment), roles[row.role], scales[row.scale], cases[row.case],
+  format(row.steps), format(row.n), format(row.mean), format(row.median), format(row.p95),
+  percent(row.pass_rate), percent(row.clear_rate), percent(row.perfect_rate), row.threshold, percent(row.threshold_rate)];
+const seconds = (value) => Number.isFinite(value) ? format(value) + " 秒" : "—";
+const environments = { standard: "標準", custom: "個別設定" };
+const starts = { fresh: "新規学習", weights_only: "既存モデルから追加学習", resume: "保存点から再開" };
+
+function latestBySeries(rows) {
   const latest = new Map();
-  for (const row of rows) latest.set([row.experiment, row.role, row.case].join("/"), row);
+  for (const row of rows) {
+    const key = [row.experiment, row.role, row.scale, row.cohort, row.case].join("/");
+    if (!latest.has(key) || row.steps >= latest.get(key).steps) latest.set(key, row);
+  }
   return [...latest.values()];
+}
+
+function details(run) {
+  const entries = [
+    ["実験目的", run.purpose], ["変更点", run.change], ["終了理由・結果", run.conclusion],
+    ["登録した比較元", run.compare_to ? name(run.compare_to) : null],
+    ["学習予算（行動数）", format(run.settings?.steps)], ["検証間隔（行動数）", format(run.settings?.evaluation_interval)],
+    ["学習の開始条件", starts[run.settings?.start]], ["育成ルート", environments[run.settings?.environment?.route]],
+    ["相談の設定", environments[run.settings?.environment?.shops]],
+    ["検証件数（途中 / 標準）", [run.settings?.validation_count, run.settings?.final_validation_count].map(format).join(" / ")],
+    ["公開時点の状態", states[run.progress?.state]], ["記録済み学習行動数", format(run.progress?.steps)],
+    ["学習時間", seconds(run.progress?.training_seconds)], ["評価時間", seconds(run.progress?.evaluation_seconds)],
+    ["経過時間（今回の実行）", seconds(run.progress?.elapsed_seconds)],
+    ["平均速度（行動/秒）", format(run.progress?.actions_per_second)],
+  ];
+  showTable("run-details", ["項目", "記録"], entries);
+  showTable("ppo-settings", ["PPO設定", "値"], Object.entries(run.settings?.ppo ?? {}).map(([key, value]) => [key, format(value)]));
+  const latest = run.progress?.ppo_updates.at(-1);
+  showTable("ppo", ["行動数", "PPO指標", "値"], Object.entries(latest ?? {})
+    .filter(([key]) => key !== "steps").map(([key, value]) => [format(latest.steps), key, format(value)]));
+}
+
+const selectionLabels = { highest_success: "最高評価値の成功例", median_success: "中央値付近の成功例", low_failure: "低成績側の失敗例" };
+const selectionPopulations = { success: "同じ検証評価・ケースの成功試行（評価値の高い順）",
+  failure: "同じ検証評価・ケースの失敗試行（中間不合格、最終不合格の順）" };
+
+function renderExamples(rows, evaluation) {
+  const container = byId("examples");
+  container.replaceChildren();
+  if (evaluation?.pass_rate === 0) {
+    container.append(element("p", "この検証評価では成功試行がありません。", "muted"));
+  }
+  if (!rows.length) {
+    container.append(element("p", "この実験・ケースの代表事例は収録されていません。", "muted"));
+    return;
+  }
+  for (const row of rows) {
+    const disclosure = element("details");
+    const outcome = row.outcome === "success" ? "成功" : "失敗・" + titles[row.failed_at];
+    const labels = (row.selections ?? []).map(({ criterion }) => selectionLabels[criterion]);
+    disclosure.append(element("summary", [cases[row.case], labels.join("・") || outcome, format(row.steps) + " 行動",
+      row.rating === null ? null : format(row.rating) + " 点"].filter(Boolean).join(" · ")));
+    if (labels.length) {
+      const selection = element("ul");
+      for (const item of row.selections) {
+        selection.append(element("li", selectionLabels[item.criterion] + "。" + selectionPopulations[item.population] +
+          "で " + format(item.n) + " 件中 " + format(item.rank) + " 位。"));
+      }
+      disclosure.append(selection);
+    } else {
+      disclosure.append(element("p", "この保存済み事例には選定時の順位が記録されていません。", "muted"));
+    }
+    const timeline = [
+      ...row.decisions.map((step) => [step.week, actions[step.action], format(step.stamina), format(step.points),
+        step.legal.map((action) => actions[action]).join("、"), null]),
+      ...row.admissions.map((step) => [step.week, titles[step.stage], null, null, null,
+        format(step.score) + " 点・" + step.rank + "位・" + (step.passed ? "合格" : "不合格")]),
+    ].sort((left, right) => left[0] - right[0]);
+    disclosure.append(table(["週", "選択・試験", "体力", "Pポイント", "選べた行動", "試験結果"], timeline));
+    container.append(disclosure);
+  }
 }
 
 async function start() {
   const response = await fetch("./data/experiments.json");
   if (!response.ok) throw new Error();
   const data = await response.json();
-  if (data.schema_version !== 1) throw new Error();
+  if (![1, 2].includes(data.schema_version)) throw new Error();
   const updated = byId("updated");
   updated.dateTime = data.updated_at;
   updated.textContent = new Date(data.updated_at).toLocaleString("ja-JP", { timeZone: "UTC" }) + " UTC";
   const experiment = byId("experiment");
+  const peer = byId("peer");
   const policy = byId("policy");
-  const name = (id) => id === "phase-7" ? "Phase 7" : id;
-  const seriesName = (row) => [row.experiment === "phase-7" ? roles[row.role] : name(row.experiment),
-    cases[row.case]].join(" · ");
+  const checkpoint = byId("checkpoint");
+  const behaviorCase = byId("behavior-case");
+  const labels = (row) => [name(row.experiment), roles[row.role], scales[row.scale], cases[row.case],
+    format(row.n) + " 件", row.cohort ? "評価セット " + row.cohort : null].filter(Boolean).join(" · ");
 
-  function render() {
+  function renderBehavior() {
     const selected = experiment.value;
+    const rows = data.behavior.filter((row) => policy.value === "cultivation" && row.experiment === selected);
+    const steps = [...new Set(rows.map((row) => row.steps))].sort((a, b) => b - a);
+    const previous = checkpoint.value;
+    populate(checkpoint, steps.map((step) => [step, format(step) + " 行動"]));
+    if (steps.includes(Number(previous)) && previous !== "") checkpoint.value = previous;
+    const watched = rows.filter((row) => row.steps === Number(checkpoint.value) && row.case === behaviorCase.value);
+    showTable("behavior", ["週", "行動", "選択数", "選択機会数", "合法候補数", "機会あたり選択率", "合法時選択率"],
+      watched.map((row) => [row.week, actions[row.action], format(row.selected), format(row.opportunities),
+        format(row.legal), percent(row.opportunities ? row.selected / row.opportunities : null),
+        percent(row.legal ? row.selected / row.legal : null)]));
+    const evaluation = data.evaluations.filter((row) => row.experiment === selected && row.policy === "cultivation" &&
+      row.case === behaviorCase.value && row.case.endsWith("-model") && row.role === "validation")
+      .sort((a, b) => Number(b.scale === "standard") - Number(a.scale === "standard") || b.steps - a.steps)[0];
+    renderExamples((data.examples ?? []).filter((row) => policy.value === "cultivation" &&
+      row.experiment === selected && row.case === behaviorCase.value), policy.value === "cultivation" ? evaluation : null);
+  }
+
+  function renderCurve() {
     const rows = data.evaluations.filter((row) => row.policy === policy.value &&
-      (row.experiment === selected || row.experiment === "phase-7"));
+      (row.experiment === experiment.value || row.experiment === peer.value));
     const curve = rows.filter((row) => row.role !== "holdout" && row.mean !== null);
     const series = new Map();
     for (const row of curve) {
-      const label = seriesName(row);
+      const label = labels(row);
       if (!series.has(label)) series.set(label, []);
       series.get(label).push(row);
     }
-    byId("local-curve").replaceChildren();
-    const localSeries = [...series].filter(([, points]) => points[0].experiment !== "phase-7");
-    if (localSeries.length) {
-      byId("local-curve").append(element("h3", "選択した実験の学習曲線"));
-      chart(byId("local-curve"), localSeries.map(([name, points]) => ({ name, points })), "実験の評価平均（点）");
-    }
     byId("curve").replaceChildren();
-    byId("curve").append(element("h3", "Phase 7 との比較"));
-    chart(byId("curve"), [...series].map(([name, points]) => ({ name, points })), "評価平均（点）");
-    byId("comparison-note").textContent = policy.value === "cultivation"
-      ? "不合格を 0 点として集計します。Phase 7 の途中評価は虹と虹＋の混合、主評価は各条件 384 試行です。比較は評価条件の異なる参考値です。"
-      : "試験・レッスンの生得点です。Phase 7 と試行条件が異なるため、参考値として比較します。";
+    chart(byId("curve"), [...series].map(([label, points]) => ({
+      name: label, points: points.sort((a, b) => a.steps - b.steps),
+    })), policy.value === "cultivation" ? "失敗を0点とした評価値の平均（点）" : "生得点の平均（点）");
     showTable("points", ["系列", "行動数", "試行数", "平均（点）"], curve.map((row) =>
-      [seriesName(row), format(row.steps), format(row.n), format(row.mean)]));
-    showTable("metrics", ["実験", "評価", "規模", "ケース", "行動数", "試行数", "平均", "中央値", "95%点", "合格率", "CLEAR率", "PERFECT率"],
-      lastBySeries(rows).map((row) => [name(row.experiment), roles[row.role],
-        { intermediate: "途中", standard: "標準" }[row.scale], cases[row.case],
-        format(row.steps), format(row.n), format(row.mean), format(row.median), format(row.p95),
-        percent(row.pass_rate), percent(row.clear_rate), percent(row.perfect_rate)]));
-    showTable("behavior", ["実験", "行動数", "ケース", "週", "行動", "選択数", "合法候補数", "選択率"],
-      data.behavior.filter((row) => policy.value === "cultivation" &&
-        (row.experiment === selected || row.experiment === "phase-7"))
-        .map((row) => [name(row.experiment), format(row.steps), cases[row.case], row.week, actions[row.action],
-          format(row.selected), format(row.legal), percent(row.legal ? row.selected / row.legal : null)]));
+      [labels(row), format(row.steps), format(row.n), format(row.mean)]));
+    showTable("metrics", metricHeaders, latestBySeries(rows.filter((row) => row.role !== "holdout")).map(metricValues));
+    showTable("holdout", metricHeaders, rows.filter((row) => row.role === "holdout").map(metricValues));
+    const declared = data.comparisons ?? [];
+    const direct = declared.find((row) => row.left === experiment.value && row.right === peer.value);
+    const reverse = declared.find((row) => row.right === experiment.value && row.left === peer.value);
+    const match = direct ?? (reverse && {
+      ...reverse, left_steps: reverse.right_steps, right_steps: reverse.left_steps,
+      pairs: reverse.pairs.map((row) => ({ ...row, mean_difference: -row.mean_difference,
+        ci95: [-row.ci95[1], -row.ci95[0]] })),
+    });
+    byId("comparison-note").textContent = match
+      ? (match.differences.map((key) => differences[key]).join("、") || "記録された評価条件が一致しています。")
+      : (peer.value ? "各実験の集計値を表示しています。この組み合わせの対応差は収録されていません。" : "");
+    showTable("pairs", ["ケース", "選択実験の行動数", "比較元の行動数", "共通試行数", "平均差（点）", "95%区間（点）"],
+      (match?.pairs ?? []).map((row) => [cases[row.case], format(match.left_steps), format(match.right_steps),
+        format(row.n), format(row.mean_difference), row.ci95.map(format).join(" ～ ")]));
+  }
+
+  function selectPolicy(preferred) {
+    const others = data.experiments.filter((run) => run.id !== experiment.value && run.policies.includes(policy.value));
+    populate(peer, [["", "比較なし"], ...others.map(({ id }) => [id, name(id)])]);
+    peer.value = others.some((run) => run.id === preferred) ? preferred :
+      (others.some((run) => run.id === "phase-7") ? "phase-7" : "");
+    renderCurve();
+    renderBehavior();
   }
 
   function selectExperiment() {
     const current = data.experiments.find(({ id }) => id === experiment.value);
     populate(policy, current.policies.map((id) => [id, titles[id]]));
-    render();
+    details(current);
+    selectPolicy(current.compare_to);
   }
 
-  showTable("experiments", ["実験", "フェーズ", "方策"], data.experiments.map((run) =>
-    [name(run.id), run.phase, run.policies.map((id) => titles[id]).join("、")]));
+  showTable("experiments", ["実験", "フェーズ", "方策", "目的"], data.experiments.map((run) =>
+    [name(run.id), run.phase, run.policies.map((id) => titles[id]).join("、"), run.purpose]));
   populate(experiment, data.experiments.map(({ id }) => [id, name(id)]));
+  populate(behaviorCase, Object.entries(cases).filter(([key]) => /^(rainbow|prism)-(model|random)$/.test(key)));
   experiment.value = data.experiments.at(-1).id;
   experiment.addEventListener("change", selectExperiment);
-  policy.addEventListener("change", render);
+  policy.addEventListener("change", () => selectPolicy(peer.value));
+  peer.addEventListener("change", renderCurve);
+  checkpoint.addEventListener("change", renderBehavior);
+  behaviorCase.addEventListener("change", renderBehavior);
   let previousWidth = 0;
   new ResizeObserver(([entry]) => {
     if (entry.contentRect.width !== previousWidth) {
       previousWidth = entry.contentRect.width;
-      render();
+      renderCurve();
     }
   }).observe(byId("curve"));
   byId("dashboard").hidden = false;
