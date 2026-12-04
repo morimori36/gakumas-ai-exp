@@ -1,0 +1,2412 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase-9-hakken-specialists",
+  "trial_count": 253,
+  "trials": [
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-000",
+      "path": "holdout/final/final-holdout-000.json.gz",
+      "gzip_bytes": 3439,
+      "sha256": "9f4a3f52e858ea44e583d0b32e42e068a82162432e893d167bf5f174dab4e52e"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-001",
+      "path": "holdout/final/final-holdout-001.json.gz",
+      "gzip_bytes": 4000,
+      "sha256": "ff02839049894867a73664edad376fe7632172e1463519dfa6c8468c0c2a9533"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-002",
+      "path": "holdout/final/final-holdout-002.json.gz",
+      "gzip_bytes": 3683,
+      "sha256": "418e413fdad511c3bb5a015a58828178058b17878384ee6d7c5056a9840885bc"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-003",
+      "path": "holdout/final/final-holdout-003.json.gz",
+      "gzip_bytes": 3898,
+      "sha256": "24a599f78d24dd71ee3f67a2d30b8ae2c628b7630250384086c5cedae3b9a008"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-004",
+      "path": "holdout/final/final-holdout-004.json.gz",
+      "gzip_bytes": 3717,
+      "sha256": "eb71ea9fd57c778da706ecd24cd5ea5e085879787694444153477178a99c5f26"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-005",
+      "path": "holdout/final/final-holdout-005.json.gz",
+      "gzip_bytes": 4092,
+      "sha256": "fe579732334fb0a71ec48890c2da12b3fe9cafebb328011b57e11314ef8a833e"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-006",
+      "path": "holdout/final/final-holdout-006.json.gz",
+      "gzip_bytes": 3824,
+      "sha256": "d8e9c116ff05e8a43a6ff55745cbb321f10ceb80b6e00ba1034c6fa3562cadc4"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-007",
+      "path": "holdout/final/final-holdout-007.json.gz",
+      "gzip_bytes": 4359,
+      "sha256": "11fe1852cb1d6ee968c6b395ea3dc8116635778c1bf22d0ef8e766148848a628"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-008",
+      "path": "holdout/final/final-holdout-008.json.gz",
+      "gzip_bytes": 4163,
+      "sha256": "f3acdd05e01d8431595dd6044b7f26c132b18820f6370a70368dae68ea553196"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-009",
+      "path": "holdout/final/final-holdout-009.json.gz",
+      "gzip_bytes": 3691,
+      "sha256": "7104df7a729a1e6c95cb5fd342b36b29dd2c0d102cf44d14d9eefb75a808c11b"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-010",
+      "path": "holdout/final/final-holdout-010.json.gz",
+      "gzip_bytes": 4091,
+      "sha256": "4fd78679c0bf92e4c23315afa683ae4c27d4fc30d0052233e8eaeef11a8edc62"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-011",
+      "path": "holdout/final/final-holdout-011.json.gz",
+      "gzip_bytes": 3633,
+      "sha256": "c222e8b4e0f665816c464816953d44c1874b3b53badf5b5af7cf4eb73e03cff2"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-012",
+      "path": "holdout/final/final-holdout-012.json.gz",
+      "gzip_bytes": 3508,
+      "sha256": "472090ced8261935e3068bbd280b34c46a407138ddaf77afcb7e45e0556f13fd"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-013",
+      "path": "holdout/final/final-holdout-013.json.gz",
+      "gzip_bytes": 4231,
+      "sha256": "ab483bdcafd95de7c1edbc09171c27b32fd80d0e1ffd23b09ff6d23954c29417"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-014",
+      "path": "holdout/final/final-holdout-014.json.gz",
+      "gzip_bytes": 3649,
+      "sha256": "cfba7692426f59e6013cb962b816ddd254133cd32a895d2c578a0f5764e235be"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-015",
+      "path": "holdout/final/final-holdout-015.json.gz",
+      "gzip_bytes": 4033,
+      "sha256": "437573a83dacbb2a62068b5843885b256a879b1a3fc1ce064ef5dca361268305"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-016",
+      "path": "holdout/final/final-holdout-016.json.gz",
+      "gzip_bytes": 3954,
+      "sha256": "2aa804ed08f310fd6e993b2307eefe55d5c734fceb20e11c64589119fc8cd7fa"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-017",
+      "path": "holdout/final/final-holdout-017.json.gz",
+      "gzip_bytes": 4138,
+      "sha256": "6d6471176f82a25e2e84b8b2d32b3a0c82318d5e44d0f4a76ae3a9decbf66768"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-018",
+      "path": "holdout/final/final-holdout-018.json.gz",
+      "gzip_bytes": 3636,
+      "sha256": "1c848f723db65b88cef24682b1353aec3d3e90b8cde9a5bd2e944766269ff2f6"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-019",
+      "path": "holdout/final/final-holdout-019.json.gz",
+      "gzip_bytes": 4059,
+      "sha256": "b05de34f8083165a01d19e2880c5561020395158776490e6671bdfc28339008e"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-020",
+      "path": "holdout/final/final-holdout-020.json.gz",
+      "gzip_bytes": 3616,
+      "sha256": "736fd1bcfcfa2e68eb702481d37f792b9ae5ccadeb8dc0b22aaa8782f2f0c785"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-021",
+      "path": "holdout/final/final-holdout-021.json.gz",
+      "gzip_bytes": 4000,
+      "sha256": "b99682ff0ebefa59e36fbd9e4e444201d9ea4507ae2ecc98759c9ae6ed08be0e"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-022",
+      "path": "holdout/final/final-holdout-022.json.gz",
+      "gzip_bytes": 4429,
+      "sha256": "f0b127d3117877fa1b8ba5616cfc1c85a92d4dc506c15a1a5ab8dbbd4e84bfcd"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-023",
+      "path": "holdout/final/final-holdout-023.json.gz",
+      "gzip_bytes": 4352,
+      "sha256": "885723f02732896c99cb6c3c1c3e748e04718f8d0fc0313eb09434a495442773"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-024",
+      "path": "holdout/final/final-holdout-024.json.gz",
+      "gzip_bytes": 4002,
+      "sha256": "b6f1c4166660c47673558663ee55764ac9a9a473616842c77286a68b401c90f4"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-025",
+      "path": "holdout/final/final-holdout-025.json.gz",
+      "gzip_bytes": 3857,
+      "sha256": "5304a8565425768e79711e2c889a0d065eb66e4ec0628b05470f2a82da874fa0"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-026",
+      "path": "holdout/final/final-holdout-026.json.gz",
+      "gzip_bytes": 4192,
+      "sha256": "6e45034ce72fc98aae59e78dc3841651545c17b0b4fcebc893acf49ab3d67411"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-027",
+      "path": "holdout/final/final-holdout-027.json.gz",
+      "gzip_bytes": 3841,
+      "sha256": "fb81ed0b32cffda12d272057c09e65a49c8f4c0b35b8cb9d3b4cb99f340e15bc"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-028",
+      "path": "holdout/final/final-holdout-028.json.gz",
+      "gzip_bytes": 3889,
+      "sha256": "026c58ea183a274031654c45d42d3bb46d89a30db349f1ab8e463e8499816a49"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-029",
+      "path": "holdout/final/final-holdout-029.json.gz",
+      "gzip_bytes": 3530,
+      "sha256": "1fda642bea9065edc90d99fcbb134a3fdb2def136d0685bfd46ffe1279f7a530"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-030",
+      "path": "holdout/final/final-holdout-030.json.gz",
+      "gzip_bytes": 4345,
+      "sha256": "a46ca3927014acbf486a05debbc2884a97ddc6152eecf8f5c5fb9fd7f475a4f0"
+    },
+    {
+      "policy": "final",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-holdout-031",
+      "path": "holdout/final/final-holdout-031.json.gz",
+      "gzip_bytes": 3969,
+      "sha256": "8edd65fc46c1969623af6777bab36156c8fd8c9a2ec38d8d9391edb4dcf9258f"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-000",
+      "path": "holdout/lesson/lesson-holdout-000.json.gz",
+      "gzip_bytes": 2417,
+      "sha256": "e98af3c72569fe70242239b802d964c28e3a28d9bc228c07ebe2a15bcfc97453",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-001",
+      "path": "holdout/lesson/lesson-holdout-001.json.gz",
+      "gzip_bytes": 2720,
+      "sha256": "75530a22115f30630a46f80f59b287e3cde1fd0d1b9e9f7dd2e36e8b26562fc9",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-002",
+      "path": "holdout/lesson/lesson-holdout-002.json.gz",
+      "gzip_bytes": 2792,
+      "sha256": "c1bbbd5834784b5d106696104d2f4767dbabcb2e0b5c5c170f0c7984ad47dbe4",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-003",
+      "path": "holdout/lesson/lesson-holdout-003.json.gz",
+      "gzip_bytes": 2665,
+      "sha256": "d74589aea0bf79d88c1aa78e558d24d91c061ec128eeb57775627f291a136b97",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-004",
+      "path": "holdout/lesson/lesson-holdout-004.json.gz",
+      "gzip_bytes": 3544,
+      "sha256": "649e423bba11b01ca81597fee12745c72f8a56247628af1ddf82ec86ff258fe1",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-005",
+      "path": "holdout/lesson/lesson-holdout-005.json.gz",
+      "gzip_bytes": 2192,
+      "sha256": "c2c2a4cd10df3e67cc313482800cb5a4185bcaf73ee7ee1d62895d86e55368f1",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-006",
+      "path": "holdout/lesson/lesson-holdout-006.json.gz",
+      "gzip_bytes": 2617,
+      "sha256": "3b77e61663bddab6e2a2108f953a7033ea20021cf683064c8d33ff281ee7e12f",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-007",
+      "path": "holdout/lesson/lesson-holdout-007.json.gz",
+      "gzip_bytes": 3146,
+      "sha256": "20a2c1f0ee918df44de68cbae15958623d5adc0037a8ef8458e6a7b6b49b3212",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-008",
+      "path": "holdout/lesson/lesson-holdout-008.json.gz",
+      "gzip_bytes": 3062,
+      "sha256": "7a69bdc4060709ddcefc7ada434036cb6eb90af60f79f5aaf0031f6ad7aaf31e",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-009",
+      "path": "holdout/lesson/lesson-holdout-009.json.gz",
+      "gzip_bytes": 3285,
+      "sha256": "00aef96097e2ef1178d18f13511caa9b46b6a6621cab7ae3e35599634c05f87c",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-010",
+      "path": "holdout/lesson/lesson-holdout-010.json.gz",
+      "gzip_bytes": 2326,
+      "sha256": "ded2525852e9570dec62edd60a31347a6a56bd5ab46e5bfeceb937fd7feac9cf",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-011",
+      "path": "holdout/lesson/lesson-holdout-011.json.gz",
+      "gzip_bytes": 2672,
+      "sha256": "7c4bb1c4f19d2415bae71c50d049330e75d473d3797b516c9e092913c6de0596",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-012",
+      "path": "holdout/lesson/lesson-holdout-012.json.gz",
+      "gzip_bytes": 2447,
+      "sha256": "a3a7ef97ff0bd174d629ba41a007bfaf858ebb0fd52871d57cb246e730fa1b1c",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-013",
+      "path": "holdout/lesson/lesson-holdout-013.json.gz",
+      "gzip_bytes": 3157,
+      "sha256": "0658473415fccd11d787fc7f95b32b89879448fd44809db6bd6076724121a7c9",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-014",
+      "path": "holdout/lesson/lesson-holdout-014.json.gz",
+      "gzip_bytes": 2482,
+      "sha256": "b4888272941909d0c990132132ae79a391b58e377f91be6fcc9772648370c4b3",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-015",
+      "path": "holdout/lesson/lesson-holdout-015.json.gz",
+      "gzip_bytes": 3136,
+      "sha256": "4de3ebe7954fbad020ba45cc8362d72ceef600f9367ea777655c1320a6f960fe",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-016",
+      "path": "holdout/lesson/lesson-holdout-016.json.gz",
+      "gzip_bytes": 2593,
+      "sha256": "ab27d9ee7c830daee881ce4a58bdb766b219e75c22736cdd30912350b5a7f116",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-017",
+      "path": "holdout/lesson/lesson-holdout-017.json.gz",
+      "gzip_bytes": 3588,
+      "sha256": "2a117578d64ed93e1b0caec263202ce47e8280996bd3df0e541b3856daff6388",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-018",
+      "path": "holdout/lesson/lesson-holdout-018.json.gz",
+      "gzip_bytes": 2721,
+      "sha256": "ea97c3eb29b040973d0e064d1633c772747b7dcadc493faba371726afccc765d",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-019",
+      "path": "holdout/lesson/lesson-holdout-019.json.gz",
+      "gzip_bytes": 2712,
+      "sha256": "0ad81874590f703530c79aa3b4c2848d844ea8861e4d0fab3bb5ce2715bf5639",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-020",
+      "path": "holdout/lesson/lesson-holdout-020.json.gz",
+      "gzip_bytes": 3921,
+      "sha256": "85b4a58c9866d36f2d0a0abf8458d7f9bf6b118d96e7be246ea02800ae616d85",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-021",
+      "path": "holdout/lesson/lesson-holdout-021.json.gz",
+      "gzip_bytes": 2201,
+      "sha256": "b80ff8227e0447d2c3afcca68901f8a38f42f79ad4eb5bc71370f8d0fc66be4f",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-022",
+      "path": "holdout/lesson/lesson-holdout-022.json.gz",
+      "gzip_bytes": 3219,
+      "sha256": "811be5151e7dde6c102a32f3c9fc830a4f66fd796553a77baae8d06e2badf8ea",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-023",
+      "path": "holdout/lesson/lesson-holdout-023.json.gz",
+      "gzip_bytes": 2850,
+      "sha256": "d7c162f97b1af0b125d84803d7ca61cbed8d899f6770481ae5f31f24cdb78207",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-024",
+      "path": "holdout/lesson/lesson-holdout-024.json.gz",
+      "gzip_bytes": 2427,
+      "sha256": "c1dd2d605d96018f04ed2afb27b029d201676b41b261302f8070140ed6278d25",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-025",
+      "path": "holdout/lesson/lesson-holdout-025.json.gz",
+      "gzip_bytes": 3603,
+      "sha256": "395937361aff6b1718c63988c5e884f7c37424adb9e61d6a981b9887923c05ce",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-026",
+      "path": "holdout/lesson/lesson-holdout-026.json.gz",
+      "gzip_bytes": 2344,
+      "sha256": "7fa9a8d66982196fe361d5df4ba2f97e08e45cef0830034697d9763c015fba31",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-027",
+      "path": "holdout/lesson/lesson-holdout-027.json.gz",
+      "gzip_bytes": 3078,
+      "sha256": "6ef72988d6b30a31fcc5b5a9259c31b12aa5936dfa953cff885d9438f11dc5e1",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-028",
+      "path": "holdout/lesson/lesson-holdout-028.json.gz",
+      "gzip_bytes": 2412,
+      "sha256": "0dc6933dc1e1e57e6aadfeef1e729efdef2f448bfe0248e270fddd709bb8ba99",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-029",
+      "path": "holdout/lesson/lesson-holdout-029.json.gz",
+      "gzip_bytes": 3027,
+      "sha256": "bbbcb744674d5a16043ee63bd803de83b2aa57978e2d1dc458f9f895e26023ce",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-030",
+      "path": "holdout/lesson/lesson-holdout-030.json.gz",
+      "gzip_bytes": 2440,
+      "sha256": "b634c04bccbb5a92c992d5e02f5621b1c06992e63a870608c66670e47d0f9717",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "holdout",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-holdout-031",
+      "path": "holdout/lesson/lesson-holdout-031.json.gz",
+      "gzip_bytes": 3105,
+      "sha256": "4d40ed0e7f0db510cf6991f4f681a28448714cee9eade9c7f53ea7c3c3327d6f",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-000",
+      "path": "holdout/midterm/midterm-holdout-000.json.gz",
+      "gzip_bytes": 2944,
+      "sha256": "a008deb3c5dfd59a6932d0212cd900f636ff2d1031aed1d2c993268138c8638b"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-001",
+      "path": "holdout/midterm/midterm-holdout-001.json.gz",
+      "gzip_bytes": 2990,
+      "sha256": "eb9e28b728946ecb0f8d0e2a09e5ba05f9209d1155dac4bb5ba20ceff8fbf46a"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-002",
+      "path": "holdout/midterm/midterm-holdout-002.json.gz",
+      "gzip_bytes": 2930,
+      "sha256": "8efd84381da8bca84b2b49c888b980214407c4a7ab47b408445cf8ab7a497302"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-003",
+      "path": "holdout/midterm/midterm-holdout-003.json.gz",
+      "gzip_bytes": 3188,
+      "sha256": "3cc297e8b8098d211fbcb19506a1406287013161be340c58fc9b196427432a33"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-004",
+      "path": "holdout/midterm/midterm-holdout-004.json.gz",
+      "gzip_bytes": 2503,
+      "sha256": "fff764dee6a4bb7b69aea9867e1143064f95538cd0d34008c9ce6de50bbfe327"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-005",
+      "path": "holdout/midterm/midterm-holdout-005.json.gz",
+      "gzip_bytes": 2778,
+      "sha256": "4ffa06e9b79af96883af9c6bc918ee1b616553cb98c8a13dc9dac800d9369a3b"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-006",
+      "path": "holdout/midterm/midterm-holdout-006.json.gz",
+      "gzip_bytes": 3006,
+      "sha256": "97dbac749dea9e40884668f841f2856045ba7adccaa2aeed76d14f8a5a690783"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-007",
+      "path": "holdout/midterm/midterm-holdout-007.json.gz",
+      "gzip_bytes": 3084,
+      "sha256": "d25c8421e97fa116cc17f069ce7b8d212fdb680ac01e126560cf48e7f9fdb438"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-008",
+      "path": "holdout/midterm/midterm-holdout-008.json.gz",
+      "gzip_bytes": 3047,
+      "sha256": "d0e9e4f3951ceb799d4424c3da656830f07883827dda2cf82d53d20e1d43e3f9"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-009",
+      "path": "holdout/midterm/midterm-holdout-009.json.gz",
+      "gzip_bytes": 3201,
+      "sha256": "3ef73efa68a3d30029d64e8167a25679f69e9558a3c864171b1ec210010177d4"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-010",
+      "path": "holdout/midterm/midterm-holdout-010.json.gz",
+      "gzip_bytes": 2772,
+      "sha256": "db6ea975c175028245b5129c94192ca6aae6d385da23ef18688c12d03211e2b3"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-011",
+      "path": "holdout/midterm/midterm-holdout-011.json.gz",
+      "gzip_bytes": 3032,
+      "sha256": "1c5a456bd8cdb602e8296bb6d9ee7b5f7585add528b422c1d1db7fded74e572a"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-012",
+      "path": "holdout/midterm/midterm-holdout-012.json.gz",
+      "gzip_bytes": 3149,
+      "sha256": "867c005cf3a0dcaf6fc430b6e9b6e095284969feb0e41b32ad4bd8ccfe2c442e"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-013",
+      "path": "holdout/midterm/midterm-holdout-013.json.gz",
+      "gzip_bytes": 2760,
+      "sha256": "3348aa43c99340cd6a5670f7dccdfb7613b7392d9046ff430c47012a38f4748a"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-014",
+      "path": "holdout/midterm/midterm-holdout-014.json.gz",
+      "gzip_bytes": 2949,
+      "sha256": "c64ab743ad8d570a86f82f915ba214d0c36205693c7c57489e00f90fdf1cf842"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-015",
+      "path": "holdout/midterm/midterm-holdout-015.json.gz",
+      "gzip_bytes": 3003,
+      "sha256": "f8db5aba4182b0270c35348d9aad08da818fa9c702f00807d6ab8bce0c77cdbd"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-016",
+      "path": "holdout/midterm/midterm-holdout-016.json.gz",
+      "gzip_bytes": 3065,
+      "sha256": "9fb8c8fd037d8caec9078765c95decf1202adc56e79cd1b65d6d187b29be5bc8"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-017",
+      "path": "holdout/midterm/midterm-holdout-017.json.gz",
+      "gzip_bytes": 2633,
+      "sha256": "d8d4b8d681d35a9a057f1a2eff53d51e67a04c94342c8a74919f2a0262045d1e"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-018",
+      "path": "holdout/midterm/midterm-holdout-018.json.gz",
+      "gzip_bytes": 2728,
+      "sha256": "9fd057d87591ab3bdfb896af577b44ea69bb834a3e95b6102278c4de10bb6547"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-019",
+      "path": "holdout/midterm/midterm-holdout-019.json.gz",
+      "gzip_bytes": 2985,
+      "sha256": "a5d6cb1d7c1901144e01d0505993b03fd09c7f56bdffdfb82c7a72d71882c14c"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-020",
+      "path": "holdout/midterm/midterm-holdout-020.json.gz",
+      "gzip_bytes": 3148,
+      "sha256": "031d7a884eca0ce70bf35d2aeb44d387f98576d17d9ccca4ee659523277d75db"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-021",
+      "path": "holdout/midterm/midterm-holdout-021.json.gz",
+      "gzip_bytes": 2905,
+      "sha256": "d27059d526f8218ab542a005b9afca70a4cb1d8801027405c0b08861c7920ca8"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-022",
+      "path": "holdout/midterm/midterm-holdout-022.json.gz",
+      "gzip_bytes": 3184,
+      "sha256": "b3f0d743d22475539cc934cf5d1536b6dbe9de65c7556099fcdd4664f5645451"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-023",
+      "path": "holdout/midterm/midterm-holdout-023.json.gz",
+      "gzip_bytes": 3114,
+      "sha256": "adf2504781b8c110750cbbc931c34449ca1194b4d740ad97eebad481fed147ff"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-024",
+      "path": "holdout/midterm/midterm-holdout-024.json.gz",
+      "gzip_bytes": 3091,
+      "sha256": "d975ba6c2a94f8486c52918e67b7fb896a9741011f003d02c7f88b1e1251db49"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-025",
+      "path": "holdout/midterm/midterm-holdout-025.json.gz",
+      "gzip_bytes": 3177,
+      "sha256": "edf3030808ddcb517cfd75d6a986378eec4ba6a320e11866256ab82433ed4f65"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-026",
+      "path": "holdout/midterm/midterm-holdout-026.json.gz",
+      "gzip_bytes": 3061,
+      "sha256": "cab138424a2d64a4b3fec30cfca1fc26b54e3280bd27f81b897fe1aaba9e7778"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-027",
+      "path": "holdout/midterm/midterm-holdout-027.json.gz",
+      "gzip_bytes": 2899,
+      "sha256": "9cb10de80b23bd5b17d92efec4066d03ab56c1597fd5d50e2cb57f87e00c8bc2"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-028",
+      "path": "holdout/midterm/midterm-holdout-028.json.gz",
+      "gzip_bytes": 2982,
+      "sha256": "45ff5f79d0cfa1750cfef1e85ef6dc6242a333da6586b05ec4aa4a7bb222bfe8"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-029",
+      "path": "holdout/midterm/midterm-holdout-029.json.gz",
+      "gzip_bytes": 3050,
+      "sha256": "602f4bd89d10c6d6281340d4fe4c130847212cc6ff058b4ef1b98ce6de6da86e"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-030",
+      "path": "holdout/midterm/midterm-holdout-030.json.gz",
+      "gzip_bytes": 3004,
+      "sha256": "813f4e7d66acde26de8f564a38ca503be6f4d3b746781bb70eeac7d4e4f82667"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-holdout-031",
+      "path": "holdout/midterm/midterm-holdout-031.json.gz",
+      "gzip_bytes": 2637,
+      "sha256": "323cc838fd164e05f47843dade0229ce566a2032027c6c8af1db61315c9f7e25"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-000",
+      "path": "holdout/produce/produce-holdout-000.json.gz",
+      "gzip_bytes": 43328,
+      "sha256": "a0fc5fb6ec38038223db507addb998b59c1b8c4973f1d77d9df1939e3be33b0c",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-001",
+      "path": "holdout/produce/produce-holdout-001.json.gz",
+      "gzip_bytes": 46364,
+      "sha256": "f260b06bc30ce8770ad813a348b2d96bbe71e28fcaa016587fa7f56af594c258",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-002",
+      "path": "holdout/produce/produce-holdout-002.json.gz",
+      "gzip_bytes": 42739,
+      "sha256": "c96bae1e1d68696264e4ea8007cca26766581c7c9209daef4dcb00a5afc4d567",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-003",
+      "path": "holdout/produce/produce-holdout-003.json.gz",
+      "gzip_bytes": 49880,
+      "sha256": "20af5cb01f6be61c49357b7b3b288d46aa5f09e86edbf2bc67f9cbb0f886d4a4",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-004",
+      "path": "holdout/produce/produce-holdout-004.json.gz",
+      "gzip_bytes": 44902,
+      "sha256": "3106b80a7cbe92c7ccc7fc54cb9a575225a2ca69196aa303bfc4fdf7e89ffb8a",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-005",
+      "path": "holdout/produce/produce-holdout-005.json.gz",
+      "gzip_bytes": 42761,
+      "sha256": "5e554c68892fb3467accb82c255cceb37b0a70a01e722a8acddbcf2bcce8c940",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-006",
+      "path": "holdout/produce/produce-holdout-006.json.gz",
+      "gzip_bytes": 46206,
+      "sha256": "032203d2e1bc24fd5bb878959777ae61089bb999c3c749d89790cc860948703a",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-007",
+      "path": "holdout/produce/produce-holdout-007.json.gz",
+      "gzip_bytes": 47227,
+      "sha256": "3069b9c384c3a82bd8048512d171a3a8b524735120de24cb0af4bf0e423c29a4",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-008",
+      "path": "holdout/produce/produce-holdout-008.json.gz",
+      "gzip_bytes": 44821,
+      "sha256": "4bc6b5b92e58130c4d6cc07eac25da42758e6de5ea7d79a66e81124a365987e2",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-009",
+      "path": "holdout/produce/produce-holdout-009.json.gz",
+      "gzip_bytes": 43086,
+      "sha256": "a29c435efca576ea476fc7fd303af3e53f56b43bde0b769feefb1b4799a6ba08",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-010",
+      "path": "holdout/produce/produce-holdout-010.json.gz",
+      "gzip_bytes": 46055,
+      "sha256": "e4b611437f239ca5a5e757f747221486bb88d9396874b7b1193265abf40fa014",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-011",
+      "path": "holdout/produce/produce-holdout-011.json.gz",
+      "gzip_bytes": 48075,
+      "sha256": "83ef1fbd6b39aed37b53eefef059af07307bacb654bc1bba41f458cd023e9990",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-012",
+      "path": "holdout/produce/produce-holdout-012.json.gz",
+      "gzip_bytes": 55857,
+      "sha256": "f27adf9c2f7e25f126e5b208c5ac29a01b195f11c3e4c4e59f4d633620078301",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-013",
+      "path": "holdout/produce/produce-holdout-013.json.gz",
+      "gzip_bytes": 52088,
+      "sha256": "d8bb5e2c7b7be862f3c2cb0b6a9134ae24c62b036a4714e57a6be6ba8016d268",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-014",
+      "path": "holdout/produce/produce-holdout-014.json.gz",
+      "gzip_bytes": 58056,
+      "sha256": "826bd436e1b7a5139a4353250918f5b00c4a8ea99a00041a8fb59d3ee439dd0d",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-015",
+      "path": "holdout/produce/produce-holdout-015.json.gz",
+      "gzip_bytes": 55461,
+      "sha256": "96613063c8c756c0d8ab6aabac09eb5c54844a63da5a11ed5e1f08d038649802",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-016",
+      "path": "holdout/produce/produce-holdout-016.json.gz",
+      "gzip_bytes": 45848,
+      "sha256": "aaf4144f7679e94a4eac0eab8164686c084040e9c0bbd71105ec0ac007c3dd60",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-017",
+      "path": "holdout/produce/produce-holdout-017.json.gz",
+      "gzip_bytes": 47122,
+      "sha256": "20b27bc22b8bee5e25be8cbce232ae63f9b90e53cd19dd85fa3264454e6a6b1d",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-018",
+      "path": "holdout/produce/produce-holdout-018.json.gz",
+      "gzip_bytes": 44056,
+      "sha256": "d0e7bc20c55b540d9eabd84319e411285b66f0cdbaa6f19a80f253402835be61",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-019",
+      "path": "holdout/produce/produce-holdout-019.json.gz",
+      "gzip_bytes": 56351,
+      "sha256": "21b79f3281ca2e95e60d0821177cacee39c69380f19e50b3bfc36ed0911a100c",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-020",
+      "path": "holdout/produce/produce-holdout-020.json.gz",
+      "gzip_bytes": 46398,
+      "sha256": "f2f35b671bc1cd0b321059dcea926f8fcdf9cece47e8027b6ae4d143daede0e8",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-021",
+      "path": "holdout/produce/produce-holdout-021.json.gz",
+      "gzip_bytes": 43417,
+      "sha256": "9e5bab60e41a064f28e2c5a0a35d8d36807686d4b30224f19af5c6ff434873a1",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-022",
+      "path": "holdout/produce/produce-holdout-022.json.gz",
+      "gzip_bytes": 50593,
+      "sha256": "c2e0eeebb00d9c92b3d0607d0d89b384f00e8330733d5cbccb722ab265377ce0",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-023",
+      "path": "holdout/produce/produce-holdout-023.json.gz",
+      "gzip_bytes": 54982,
+      "sha256": "af4dbc1c7abea7901ae5090b75e803e84a61c2d9abcf788fd0676a2cb9d32e80",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-024",
+      "path": "holdout/produce/produce-holdout-024.json.gz",
+      "gzip_bytes": 44578,
+      "sha256": "576b57a0d549933c6518a94be5feb52fb068ff9c32142577b47e2a3a4f2a18b6",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-025",
+      "path": "holdout/produce/produce-holdout-025.json.gz",
+      "gzip_bytes": 41358,
+      "sha256": "569453beee39c737ebb0b6578a6806e03dc4dcb1b0184d74592974f8c0bd3174",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-026",
+      "path": "holdout/produce/produce-holdout-026.json.gz",
+      "gzip_bytes": 47453,
+      "sha256": "f9b019f093397243679c91b6d667c4c5f3051c11e697f4d7f5c2a4b70e7ea610",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-027",
+      "path": "holdout/produce/produce-holdout-027.json.gz",
+      "gzip_bytes": 47082,
+      "sha256": "f6f7713797583270a3963273513f1346bb5eccdb6bccb21d1a86f32e6832af8d",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-028",
+      "path": "holdout/produce/produce-holdout-028.json.gz",
+      "gzip_bytes": 41349,
+      "sha256": "b90b0709a9a695f4cb782613a0d9caf1e8979988ade0ab88aed35c00189c4ad1",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-029",
+      "path": "holdout/produce/produce-holdout-029.json.gz",
+      "gzip_bytes": 46287,
+      "sha256": "c2955dcb015270326d957bec31efe23865ffc7d61f746d4b5830ed45ada1d62e",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-030",
+      "path": "holdout/produce/produce-holdout-030.json.gz",
+      "gzip_bytes": 53710,
+      "sha256": "3cf0b308e5b2933a76e4217b52b110ce7e929786d812b50d9a9319d0c7e9dbf9",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "holdout",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-holdout-031",
+      "path": "holdout/produce/produce-holdout-031.json.gz",
+      "gzip_bytes": 56378,
+      "sha256": "1e434ddfdcf915addebd34ec23770cdfb2d42e63c52797883d2a35b7265f3d2c",
+      "failed_at": "final"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-000",
+      "path": "validation/final/final-validation-000.json.gz",
+      "gzip_bytes": 3855,
+      "sha256": "11bd6f591202c26a65796dd225d21ccc7b4ee7ccb5c36a1e7436653ac2cfe753"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-001",
+      "path": "validation/final/final-validation-001.json.gz",
+      "gzip_bytes": 4131,
+      "sha256": "0f9dda966493a5f4e5eac668834dfd1f8196c6c51e0d9eddb40182e2338bce62"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-002",
+      "path": "validation/final/final-validation-002.json.gz",
+      "gzip_bytes": 4203,
+      "sha256": "4be4a73ec54dc26b423863896d4269f99f5ef3261f0633aff82fca5dad565625"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-003",
+      "path": "validation/final/final-validation-003.json.gz",
+      "gzip_bytes": 3918,
+      "sha256": "88b56f5ee2a4ae63baabeffd08fa19a92a679f70eb7a27e4cc11461f1c70e92d"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-004",
+      "path": "validation/final/final-validation-004.json.gz",
+      "gzip_bytes": 3897,
+      "sha256": "220165528bed8ea422cdd841b1dce9f0705ed2af3e77e5ce3aedabf11a9e70b7"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-005",
+      "path": "validation/final/final-validation-005.json.gz",
+      "gzip_bytes": 4329,
+      "sha256": "b31f0ff7f89fda7eaf415adf9171ae4dc59c1c7f0c9fb67e29e9a071cb40732d"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-006",
+      "path": "validation/final/final-validation-006.json.gz",
+      "gzip_bytes": 3985,
+      "sha256": "baaefbe27462934dd31756ba422adffe620fd75fd1ca78e433a5b911108b3a83"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-007",
+      "path": "validation/final/final-validation-007.json.gz",
+      "gzip_bytes": 3991,
+      "sha256": "9a2ff9866169ef83aeab27f4496b0d4d028e52f0425b05a85516901144ae7c88"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-008",
+      "path": "validation/final/final-validation-008.json.gz",
+      "gzip_bytes": 3938,
+      "sha256": "4c22bdfce0493a089c69ad239f426bb3ba669887f7d66dee822d79e6213827ab"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-009",
+      "path": "validation/final/final-validation-009.json.gz",
+      "gzip_bytes": 4274,
+      "sha256": "937a60d9329937699da6989d8cd20809582622ff3d9434de1992a71a2cd74bb3"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-010",
+      "path": "validation/final/final-validation-010.json.gz",
+      "gzip_bytes": 4660,
+      "sha256": "1f825794fcf47f969c1402fee5501ca3f46a4b9188d24bbf57861ac5d516279c"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-011",
+      "path": "validation/final/final-validation-011.json.gz",
+      "gzip_bytes": 3935,
+      "sha256": "30a6f414115bbf88a70dca94e804ea9d201d8909ee31e1a699546fd8665ea564"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-012",
+      "path": "validation/final/final-validation-012.json.gz",
+      "gzip_bytes": 3686,
+      "sha256": "35a7c93912fd6a4f150fcce7f14b8927e2c43f83e3a7805a294b3346027e678f"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-013",
+      "path": "validation/final/final-validation-013.json.gz",
+      "gzip_bytes": 4362,
+      "sha256": "382d101e2cbeb9b9bded9b72421259dec88bba6858e6f8d337298eb5bc8bce94"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-014",
+      "path": "validation/final/final-validation-014.json.gz",
+      "gzip_bytes": 3661,
+      "sha256": "06f80b03b652ff338510954cfc657ddc283e47f3eada796b7d426f8f680471ab"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-015",
+      "path": "validation/final/final-validation-015.json.gz",
+      "gzip_bytes": 3473,
+      "sha256": "9e3c2e35ee63c849ab21143f459d2aee6a771a51efcdfa98914bb5adbf8a4f49"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-016",
+      "path": "validation/final/final-validation-016.json.gz",
+      "gzip_bytes": 3789,
+      "sha256": "ff2613328b61c199156e5d5ef86f04ee8d8b43925673c92df71657efe6b2cf40"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-017",
+      "path": "validation/final/final-validation-017.json.gz",
+      "gzip_bytes": 4128,
+      "sha256": "24fb1d35928405ed31214894c72f44301e17ea93cb10c5c63bdcff28ad701b32"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-018",
+      "path": "validation/final/final-validation-018.json.gz",
+      "gzip_bytes": 4082,
+      "sha256": "505005f9d675608820259cc1c8cc06730badf02cdb2fb39ed64d046e7dd6c910"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-019",
+      "path": "validation/final/final-validation-019.json.gz",
+      "gzip_bytes": 4128,
+      "sha256": "676299fe36043bbed713edddf7a394f0a6bd80a57a6f40d32381128d5da98dd7"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-020",
+      "path": "validation/final/final-validation-020.json.gz",
+      "gzip_bytes": 3978,
+      "sha256": "b4f9f16b442a238697b3c2b22b52cdffacacc9f79d222833892d9b4edd59f612"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-021",
+      "path": "validation/final/final-validation-021.json.gz",
+      "gzip_bytes": 4477,
+      "sha256": "f014c1b052b2fa95e41803e7d2399015ffc987405e81ebdf73226db6e0e07927"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-022",
+      "path": "validation/final/final-validation-022.json.gz",
+      "gzip_bytes": 3690,
+      "sha256": "755c888b8e2fb750c882b4e3b4a20a3786c2e8c016e751d53efd1927bbf6b8a7"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-023",
+      "path": "validation/final/final-validation-023.json.gz",
+      "gzip_bytes": 3652,
+      "sha256": "bddc12655b5ab90f0baba7630c43284c8a55efbea4ebe7149eb12afba946c50e"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-024",
+      "path": "validation/final/final-validation-024.json.gz",
+      "gzip_bytes": 3624,
+      "sha256": "26e55dd6de5ee74c017c1eaee37efd80b4e3b4f011ca8948fe9f72cdb8ea22d4"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-025",
+      "path": "validation/final/final-validation-025.json.gz",
+      "gzip_bytes": 4195,
+      "sha256": "3ac794a6282ea963cc97d1e99cc2c8a650f85ecf78c2d1d3be7d503fd0ea3d42"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-026",
+      "path": "validation/final/final-validation-026.json.gz",
+      "gzip_bytes": 3872,
+      "sha256": "cd002623f8ca9008f3364409f4978332f95ee56f0c1cf0e16a30990d74bfb85e"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-027",
+      "path": "validation/final/final-validation-027.json.gz",
+      "gzip_bytes": 4116,
+      "sha256": "0fa7ee1fd7988c470bdf184652df268ffde11c4408196e6c4b7fbdd250fbec86"
+    },
+    {
+      "policy": "final",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "final-validation-028",
+      "path": "validation/final/final-validation-028.json.gz",
+      "gzip_bytes": 3785,
+      "sha256": "2abbe3de8395b799586f0fac5246a6b1fef7f27b354fcf4c5b74dbc4397e4209"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-000",
+      "path": "validation/lesson/lesson-validation-000.json.gz",
+      "gzip_bytes": 2510,
+      "sha256": "c63bc153f737b8c2b904ce139f9d5db156031bfdc1bf059666a51aa8634bd72e",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-001",
+      "path": "validation/lesson/lesson-validation-001.json.gz",
+      "gzip_bytes": 3120,
+      "sha256": "b86887c2436af8a504588bf53b426c8af9ae13b98c9d7d49675fd81289e879ca",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-002",
+      "path": "validation/lesson/lesson-validation-002.json.gz",
+      "gzip_bytes": 2303,
+      "sha256": "e0a302894430f9723953119f3629afeb19595d4fb9aa368a867f863bc9eec1c4",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-003",
+      "path": "validation/lesson/lesson-validation-003.json.gz",
+      "gzip_bytes": 3025,
+      "sha256": "29c34987ce43fa43a9c9fa3c199ae9974a2b3d3b30994ccf6dabbbd1e8de7ff9",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-004",
+      "path": "validation/lesson/lesson-validation-004.json.gz",
+      "gzip_bytes": 3153,
+      "sha256": "2a624525800e99a53a0a291f747791db3d2a52a6a6bfde2811ca4450360ecb8c",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-005",
+      "path": "validation/lesson/lesson-validation-005.json.gz",
+      "gzip_bytes": 4103,
+      "sha256": "25d66631a29d841ae9ee5fe4448e26e5060864c858ca00555a59c41d802abaee",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-006",
+      "path": "validation/lesson/lesson-validation-006.json.gz",
+      "gzip_bytes": 2398,
+      "sha256": "77451e69cb23d32473c87e1d5e65c3cbad42bcc209ba7c2b86b8532a9a47a5e7",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-007",
+      "path": "validation/lesson/lesson-validation-007.json.gz",
+      "gzip_bytes": 2378,
+      "sha256": "75d8cfea845b21935ff6749b5ed7169e84bdb7ef8584bf932c5a63d8a3adf29f",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-008",
+      "path": "validation/lesson/lesson-validation-008.json.gz",
+      "gzip_bytes": 3005,
+      "sha256": "4870bc2adc7a3a603bfcba6ce4b7989c17e9a097e5542aa9c44345503e871271",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-009",
+      "path": "validation/lesson/lesson-validation-009.json.gz",
+      "gzip_bytes": 2351,
+      "sha256": "0da8d695deed72e4d7643c5fe82758b1b8430794fe18b8c0f4188fd92cf06bb8",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-010",
+      "path": "validation/lesson/lesson-validation-010.json.gz",
+      "gzip_bytes": 3200,
+      "sha256": "97c90e19880acf6f355c150dd006ffdeb7bc376e6254147b2f55578e518d8f20",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-011",
+      "path": "validation/lesson/lesson-validation-011.json.gz",
+      "gzip_bytes": 2356,
+      "sha256": "fddb8cb00bdba2d9641d52ca9e9a74cd120ec705f75cb5322880491908fe2f06",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-012",
+      "path": "validation/lesson/lesson-validation-012.json.gz",
+      "gzip_bytes": 3116,
+      "sha256": "e5b9dbf7559d6c92dfe8fa083a6284fecd86c26344ce9502ca1d351325ea761a",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-013",
+      "path": "validation/lesson/lesson-validation-013.json.gz",
+      "gzip_bytes": 2539,
+      "sha256": "bdb271d52f80c69597a69114391a1df096a3d999756876ed2396b898ab12cb03",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-014",
+      "path": "validation/lesson/lesson-validation-014.json.gz",
+      "gzip_bytes": 3355,
+      "sha256": "c7d9196e7b2bf02ed8623e7244599818efcd8ada9226f66b6c50c2915eb83eaa",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-015",
+      "path": "validation/lesson/lesson-validation-015.json.gz",
+      "gzip_bytes": 2522,
+      "sha256": "0b1f2b6b5fbd3f20f1bae074b25b2c373023ed275b890584c3fc6ee6179e1ada",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-016",
+      "path": "validation/lesson/lesson-validation-016.json.gz",
+      "gzip_bytes": 2822,
+      "sha256": "a58ff9b730999892b792d3247d1b433cebd2b1125b730aab0f7016355ced9f0e",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-017",
+      "path": "validation/lesson/lesson-validation-017.json.gz",
+      "gzip_bytes": 2561,
+      "sha256": "17869208fdd0a68707b763c50b5f48c97491670ed1b548d6bacbf85e0ab7bc25",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-018",
+      "path": "validation/lesson/lesson-validation-018.json.gz",
+      "gzip_bytes": 3124,
+      "sha256": "a326f7beaed5868eebd45cd73621522f8124d943cd7cbb147f7d630191d59bcb",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-019",
+      "path": "validation/lesson/lesson-validation-019.json.gz",
+      "gzip_bytes": 2613,
+      "sha256": "ca245c567c4b90da00b737e9273217baa8bb31ffbc3961540d85c160d1a570bd",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-020",
+      "path": "validation/lesson/lesson-validation-020.json.gz",
+      "gzip_bytes": 3338,
+      "sha256": "cfad267370ccce17bc874579c1870f9c9629f2862c832a9665cfe9cd1f5a4bbe",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-021",
+      "path": "validation/lesson/lesson-validation-021.json.gz",
+      "gzip_bytes": 2516,
+      "sha256": "bcfe8083110242107296e20165d4eb1777bd79fe7775b2ee3c2de3ccd280907e",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-022",
+      "path": "validation/lesson/lesson-validation-022.json.gz",
+      "gzip_bytes": 3410,
+      "sha256": "9b0a009f01cdf9492e225cd6e7d80788d55a384dee5a18a9c8ae714582ed2727",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-023",
+      "path": "validation/lesson/lesson-validation-023.json.gz",
+      "gzip_bytes": 2380,
+      "sha256": "647da007fc52bf4bb54f2e0d50be4cea3218089553f9e91bbfc177e076e67135",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-024",
+      "path": "validation/lesson/lesson-validation-024.json.gz",
+      "gzip_bytes": 2731,
+      "sha256": "71c4453b9115fc8b765edc923fe03a3df7b85424e02ea428c182d0a4ad91cb7f",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-025",
+      "path": "validation/lesson/lesson-validation-025.json.gz",
+      "gzip_bytes": 2663,
+      "sha256": "4fed21fa99e05781bcd61bc9267a7a2eef022ad0888092ad5f2c336cc9304781",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-026",
+      "path": "validation/lesson/lesson-validation-026.json.gz",
+      "gzip_bytes": 3128,
+      "sha256": "c258a591f5af593ca49eb5b6d1343ab8271f9efa1d78ac8ac63ced30df942282",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-027",
+      "path": "validation/lesson/lesson-validation-027.json.gz",
+      "gzip_bytes": 2393,
+      "sha256": "d01e9e1c2e32259f2ff521bc9ac98046f7270d8124f33b924b4d1571b08095e2",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-028",
+      "path": "validation/lesson/lesson-validation-028.json.gz",
+      "gzip_bytes": 3286,
+      "sha256": "94a8aca5a574ecafc9694045058109420148afaf45c8e8ab57249065f701e2ee",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-029",
+      "path": "validation/lesson/lesson-validation-029.json.gz",
+      "gzip_bytes": 2503,
+      "sha256": "82babc2b586a15e295059e40fe3338af0b2e3eaa818132708b0fb7d7a58db460",
+      "end_reason": "score"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-030",
+      "path": "validation/lesson/lesson-validation-030.json.gz",
+      "gzip_bytes": 3135,
+      "sha256": "261f76c207d4ec89cc44c89ca2993c8f18509792fa6dc6b11e34424aafbd48af",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "lesson",
+      "evaluation": "validation",
+      "checkpoint_steps": 75008,
+      "trial_id": "lesson-validation-031",
+      "path": "validation/lesson/lesson-validation-031.json.gz",
+      "gzip_bytes": 2789,
+      "sha256": "2384d65e1ba9517ce93340f333bf52075fd6bd8df735bb53241fa6fb1b0e4e80",
+      "end_reason": "turn_limit"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-000",
+      "path": "validation/midterm/midterm-validation-000.json.gz",
+      "gzip_bytes": 3000,
+      "sha256": "93d979cd3b3a7c9dd9848074ee25fc5ddf78aec543c38cf4a483eb0b531bb9f5"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-001",
+      "path": "validation/midterm/midterm-validation-001.json.gz",
+      "gzip_bytes": 2673,
+      "sha256": "57c0a64cf5d11d41f71ae9842ead9d2b1af62a55bf4d4b9cbaee5f02343143d4"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-002",
+      "path": "validation/midterm/midterm-validation-002.json.gz",
+      "gzip_bytes": 2687,
+      "sha256": "3ab4ee328f56b6ce46191bfa92e63ba2e46c4d21baf0242ad57f8a6fe4e4069f"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-003",
+      "path": "validation/midterm/midterm-validation-003.json.gz",
+      "gzip_bytes": 3003,
+      "sha256": "828a051a02d94bbafa9a04991b4418a4dd21224435a08d242563af1762de1196"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-004",
+      "path": "validation/midterm/midterm-validation-004.json.gz",
+      "gzip_bytes": 2632,
+      "sha256": "93146b86b1b79b875199da2189e32af6d86ec0dc38f1bee2612f63a275038234"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-005",
+      "path": "validation/midterm/midterm-validation-005.json.gz",
+      "gzip_bytes": 3377,
+      "sha256": "cee85508b7128b8ef9f5d5f58ee17818c06c3664090ae942d87ebb204848da68"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-006",
+      "path": "validation/midterm/midterm-validation-006.json.gz",
+      "gzip_bytes": 3117,
+      "sha256": "6bf3e332b6707a95ed730965b39fbedb7271d211d5cd6f6cf92fc7405231ccf6"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-007",
+      "path": "validation/midterm/midterm-validation-007.json.gz",
+      "gzip_bytes": 3006,
+      "sha256": "0c8f2d24db9545560970a83caf7b2027dd29ad4fb623f528a0ea2f6efa2a2d72"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-008",
+      "path": "validation/midterm/midterm-validation-008.json.gz",
+      "gzip_bytes": 3024,
+      "sha256": "aa6ac008d994399405553ae1fbdd1b0b155c246c58e93e3c19b84a64dea76fbb"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-009",
+      "path": "validation/midterm/midterm-validation-009.json.gz",
+      "gzip_bytes": 3051,
+      "sha256": "dd3bed5bb32ee74c4b105522dd1f1420141c5b103ae5e6b8b3abf7df1c7a12b9"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-010",
+      "path": "validation/midterm/midterm-validation-010.json.gz",
+      "gzip_bytes": 3266,
+      "sha256": "9d3b5f1d72913874ce2e0f41c26500da91e932eaded86f5fe63ba8a3d1d9e3ad"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-011",
+      "path": "validation/midterm/midterm-validation-011.json.gz",
+      "gzip_bytes": 3122,
+      "sha256": "5c54c18792cc8816225997ad9ad463294cd9b19bef50f44420c9936876a4cc92"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-012",
+      "path": "validation/midterm/midterm-validation-012.json.gz",
+      "gzip_bytes": 3059,
+      "sha256": "97cd1665257f5fab3a60b2c0cab86b3281675ea62de7f0aaa7afb21a4addac54"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-013",
+      "path": "validation/midterm/midterm-validation-013.json.gz",
+      "gzip_bytes": 3127,
+      "sha256": "efb9d571ced5e1419685f050e71f4f1321360da155399bd0cb28d1a33616c896"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-014",
+      "path": "validation/midterm/midterm-validation-014.json.gz",
+      "gzip_bytes": 3102,
+      "sha256": "800d5e4cfeb0a9fd4e1144c688068c6ea0341c589cb2a85f9f8a7f31d27e9d99"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-015",
+      "path": "validation/midterm/midterm-validation-015.json.gz",
+      "gzip_bytes": 2599,
+      "sha256": "a1fc00b21522bb836767ce7859d21517a4d3fd6b81563307522e54a413ae8e41"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-016",
+      "path": "validation/midterm/midterm-validation-016.json.gz",
+      "gzip_bytes": 2504,
+      "sha256": "7f0439464970bee93287f6cbb256abee9873ddfe41c61f4af4dff8da39641a7a"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-017",
+      "path": "validation/midterm/midterm-validation-017.json.gz",
+      "gzip_bytes": 2777,
+      "sha256": "ada11c002a243597f15f3e395e0a058d43249685f09f34b2da508497f8f65045"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-018",
+      "path": "validation/midterm/midterm-validation-018.json.gz",
+      "gzip_bytes": 2627,
+      "sha256": "88719d695bf0b4d20b28825edae87ee40c0546947c31c9df87bb1abab26d060d"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-019",
+      "path": "validation/midterm/midterm-validation-019.json.gz",
+      "gzip_bytes": 3133,
+      "sha256": "3e56dde98cf46a0d47414588bc7e3eeaa81d5fad8308f207b294e3e1286423dc"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-020",
+      "path": "validation/midterm/midterm-validation-020.json.gz",
+      "gzip_bytes": 2982,
+      "sha256": "fe66afb72b717bd98cfc3d54dd5da41cc433e5366b89540ebe19f18f9889303f"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-021",
+      "path": "validation/midterm/midterm-validation-021.json.gz",
+      "gzip_bytes": 2994,
+      "sha256": "4df4bdb69dd1c0671ff319aa0689d41267db72e11e0331b6b416f5a31fa7bbb6"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-022",
+      "path": "validation/midterm/midterm-validation-022.json.gz",
+      "gzip_bytes": 3155,
+      "sha256": "b39e193474dd939f50ee3b0d4b74ff58a901561cfe7c04d35b48fa0d4a00bf5b"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-023",
+      "path": "validation/midterm/midterm-validation-023.json.gz",
+      "gzip_bytes": 3023,
+      "sha256": "0c5817a43193b4d3aa609e20f1dffe394c0d8b18ab9a6d0e26cb8bba9ea725ff"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-024",
+      "path": "validation/midterm/midterm-validation-024.json.gz",
+      "gzip_bytes": 2911,
+      "sha256": "b221b107990e8f11afd1b9c2ac6e60919b0b1f48b30989817b5400132749de60"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-025",
+      "path": "validation/midterm/midterm-validation-025.json.gz",
+      "gzip_bytes": 3108,
+      "sha256": "3e5dd3128dd50494d595c4ef5e1ffcfb7de7112f68624a7531ec49fdf818115a"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-026",
+      "path": "validation/midterm/midterm-validation-026.json.gz",
+      "gzip_bytes": 3127,
+      "sha256": "ebecb3775e863c30d4dd38e6536843900aa1dc267acf6c4cf821e3b8314714d3"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-027",
+      "path": "validation/midterm/midterm-validation-027.json.gz",
+      "gzip_bytes": 3029,
+      "sha256": "3536c15782d64b8ab3c58bbf9a28b57c97f92f5078aff4aced1a20add9c05d20"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-028",
+      "path": "validation/midterm/midterm-validation-028.json.gz",
+      "gzip_bytes": 2926,
+      "sha256": "273cbb138198ccaf05364d89d8911839698ae0c58a7ea6f8ab5d520f46ad5b25"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-029",
+      "path": "validation/midterm/midterm-validation-029.json.gz",
+      "gzip_bytes": 2991,
+      "sha256": "4db7e9dc0ebbfff242d78ab8d674e44e9f1fdfbb1b0c9eb983a991bde630e905"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-030",
+      "path": "validation/midterm/midterm-validation-030.json.gz",
+      "gzip_bytes": 3025,
+      "sha256": "c60075914d7b5f29b2e952ff05ab03a153b1119c6a964e3b28c942ff97883815"
+    },
+    {
+      "policy": "midterm",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "midterm-validation-031",
+      "path": "validation/midterm/midterm-validation-031.json.gz",
+      "gzip_bytes": 2694,
+      "sha256": "65ccb48f05357a99ebbef10dc651e058f4d7cd2b190db62ff09788b608ea4d0c"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-000",
+      "path": "validation/produce/produce-validation-000.json.gz",
+      "gzip_bytes": 53234,
+      "sha256": "e1685c0e0ccf8895a31939f6f9497582e7062778caf9fe29f6edef2e3cca8249",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-001",
+      "path": "validation/produce/produce-validation-001.json.gz",
+      "gzip_bytes": 51915,
+      "sha256": "b4a43a0caea0bbbba220d521893c9a66e0edeeef1d53bc6e9441a3c1df0bdae5",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-002",
+      "path": "validation/produce/produce-validation-002.json.gz",
+      "gzip_bytes": 45490,
+      "sha256": "67c6041edf974db4197caecb364ae9640ded2e965c8a74407261a28f9cce28ce",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-003",
+      "path": "validation/produce/produce-validation-003.json.gz",
+      "gzip_bytes": 44025,
+      "sha256": "cc90557e21d074a01e49102f7ce646ed645073f4b6aef7ad10a3dc461089f952",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-004",
+      "path": "validation/produce/produce-validation-004.json.gz",
+      "gzip_bytes": 47999,
+      "sha256": "a800c52c27762dea52ab2580d42236f87606142b7d0d94ce89fdd330b498e276",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-005",
+      "path": "validation/produce/produce-validation-005.json.gz",
+      "gzip_bytes": 40072,
+      "sha256": "cb79d60cd4b862d736528af46ec45cc6d056b3205bc96b808a0d0b373cf9afb6",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-006",
+      "path": "validation/produce/produce-validation-006.json.gz",
+      "gzip_bytes": 43281,
+      "sha256": "a45c86eaf658dcb4a61e91183035dff7bc5b98176a8c096c8a6b478f875b55ea",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-007",
+      "path": "validation/produce/produce-validation-007.json.gz",
+      "gzip_bytes": 57282,
+      "sha256": "1cf8f20b7128f0c4e9ba0ee6af39494e22652a2b73619422037a2fdc8cf323c2",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-008",
+      "path": "validation/produce/produce-validation-008.json.gz",
+      "gzip_bytes": 42485,
+      "sha256": "6505eadf91777e70eed50a850f0978a85fc56692027613c2faba9fbe7ceb77f8",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-009",
+      "path": "validation/produce/produce-validation-009.json.gz",
+      "gzip_bytes": 21631,
+      "sha256": "2c33e4a4b51395fd69ba845b1477c6a8bc92ee0a999aef0a8f29abfb91a2216f",
+      "failed_at": "midterm"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-010",
+      "path": "validation/produce/produce-validation-010.json.gz",
+      "gzip_bytes": 47750,
+      "sha256": "4e57b147caa1d656b2622cc4901c9fcf4ca4b38a22fddd452dda6eceda03a6f4",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-011",
+      "path": "validation/produce/produce-validation-011.json.gz",
+      "gzip_bytes": 56491,
+      "sha256": "5bc9f2b1ba4b27526355ed05b90252e774780e1b47decfcb6670e7622e3462d7",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-012",
+      "path": "validation/produce/produce-validation-012.json.gz",
+      "gzip_bytes": 44628,
+      "sha256": "6f37e66aedd45d66b1cf7f092a4e6003dbfdf34078cfdcaabffb8178dc80b45d",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-013",
+      "path": "validation/produce/produce-validation-013.json.gz",
+      "gzip_bytes": 55032,
+      "sha256": "6606d79ce6be568eb83e556c8e9f97936005c62a2cb9918776f217c9635d6740",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-014",
+      "path": "validation/produce/produce-validation-014.json.gz",
+      "gzip_bytes": 47096,
+      "sha256": "fb2cae6bd732256497a8e0d0c7e310ea97eed02a0ddd6d1a3a9d8899d5704211",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-015",
+      "path": "validation/produce/produce-validation-015.json.gz",
+      "gzip_bytes": 44499,
+      "sha256": "173826a05efd44465abf48ea60064baf380ea8036831f4d86e7cd10d3c866dc3",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-016",
+      "path": "validation/produce/produce-validation-016.json.gz",
+      "gzip_bytes": 53612,
+      "sha256": "a1866aed4ec36e7ef9186cfb674cac9c6c1574eebe6a1e0570d9667c8bd5347f",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-017",
+      "path": "validation/produce/produce-validation-017.json.gz",
+      "gzip_bytes": 49819,
+      "sha256": "a06893893175ad2c65e4889398ede9865a32f0745b8797cafda69a4c2663d739",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-018",
+      "path": "validation/produce/produce-validation-018.json.gz",
+      "gzip_bytes": 49354,
+      "sha256": "ef84e0a65f5072adb2e11fb5e38977f1795aeef8c0f4d360f066ff56d3559443",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-019",
+      "path": "validation/produce/produce-validation-019.json.gz",
+      "gzip_bytes": 40956,
+      "sha256": "98f1fbfe05ff965d035b9e167b0a6271e392f37654a946818c1a43f57d8ae25a",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-020",
+      "path": "validation/produce/produce-validation-020.json.gz",
+      "gzip_bytes": 46515,
+      "sha256": "85521f568edab230082cb789ed9edaecc807521b147cd067ecc787c9513bbba2",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-021",
+      "path": "validation/produce/produce-validation-021.json.gz",
+      "gzip_bytes": 45568,
+      "sha256": "a00c4466eacb33af5fc0841151306f23d04b4f7c6f719ceadfc8b10b738d99d3",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-022",
+      "path": "validation/produce/produce-validation-022.json.gz",
+      "gzip_bytes": 45031,
+      "sha256": "44b8bb0da577f8fa6a7ddf268c5907cd15c2ee4bc0c6c119d9d31415c0956314",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-023",
+      "path": "validation/produce/produce-validation-023.json.gz",
+      "gzip_bytes": 46690,
+      "sha256": "ac0abedb61d33c0e674d5217b9889173727b6a2323a2f00e87bdcc07b0afebbb",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-024",
+      "path": "validation/produce/produce-validation-024.json.gz",
+      "gzip_bytes": 40344,
+      "sha256": "76b59b2d1014dee7d8767e68d885cc1b7037b211c227074a36d11b5ed78e2433",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-025",
+      "path": "validation/produce/produce-validation-025.json.gz",
+      "gzip_bytes": 50103,
+      "sha256": "7fff122131f9dba47b389eedb66d04ac26cf0b19dd07e5e40657c45f59cd393e",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-026",
+      "path": "validation/produce/produce-validation-026.json.gz",
+      "gzip_bytes": 47127,
+      "sha256": "9cbeb2efcb65e11eceddb8643a9a832a1b41d33fb5e79ae20e58d2982cf0c12f",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-027",
+      "path": "validation/produce/produce-validation-027.json.gz",
+      "gzip_bytes": 53536,
+      "sha256": "6b3ab5ba8e4f8d82b9e5dd10e78dea99354f8d48b27fe565cf714699744ca2b8",
+      "failed_at": null
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-028",
+      "path": "validation/produce/produce-validation-028.json.gz",
+      "gzip_bytes": 46429,
+      "sha256": "54c276cbae6e4d9f59f3f21bb793fba980997bcf572f4abc68d7c98dd8424e22",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-029",
+      "path": "validation/produce/produce-validation-029.json.gz",
+      "gzip_bytes": 20869,
+      "sha256": "bfb07cf3a24afd1072e80189239b5cd70b225076c268a0a5dd9f69b8af7570f4",
+      "failed_at": "midterm"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-030",
+      "path": "validation/produce/produce-validation-030.json.gz",
+      "gzip_bytes": 41421,
+      "sha256": "ab47870763c62c36482fa01ef39cfdc7bbb0b834f3a56990e73fe10712493ea7",
+      "failed_at": "final"
+    },
+    {
+      "policy": "produce",
+      "evaluation": "validation",
+      "checkpoint_steps": 100096,
+      "trial_id": "produce-validation-031",
+      "path": "validation/produce/produce-validation-031.json.gz",
+      "gzip_bytes": 55835,
+      "sha256": "6d87ba78b6ffbb56e39d43934d83020f866045b8807fc60da48992ab9a399516",
+      "failed_at": "final"
+    }
+  ]
+}

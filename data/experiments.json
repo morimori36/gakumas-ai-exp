@@ -1,5 +1,8 @@
 {
   "schema_version": 2,
+  "trace_indexes": {
+    "phase-9-hakken-specialists": "traces/phase-9-hakken-specialists/index.json"
+  },
   "updated_at": "2026-12-02T01:34:01+00:00",
   "experiments": [
     {
