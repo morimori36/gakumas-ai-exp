@@ -1,0 +1,14 @@
+.bar a { color: inherit; }
+.fields { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 12px; }
+.fields label { display: grid; min-width: 0; gap: 4px; }
+.fields :is(input, select) { max-width: 100%; }
+.table-scroll { overflow-x: auto; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 35rem; overflow: auto; }
+button { cursor: pointer; padding: .4rem .65rem; }
+.steps { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .5rem; margin-block: .75rem; }
+.steps select { min-width: 0; }
+.trace-states { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+@media (max-width: 640px) {
+  .fields { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .trace-states { grid-template-columns: minmax(0, 1fr); }
+}
