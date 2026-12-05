@@ -3,7 +3,12 @@ const state = { root: null, index: null, url: null, group: null, selection: 0, p
 const dash = "—";
 const format = (value) => typeof value === "number" ? value.toLocaleString("ja-JP", { maximumFractionDigits: 4 }) : value ?? dash;
 const policyTitles = { lesson: "レッスン", midterm: "中間試験", final: "最終試験", produce: "育成" };
-const cases = { model: "保存点", selected: "採用", initial: "初期", random: "合法ランダム", "trained-end": "学習終了点" };
+const cases = { model: "保存点", selected: "採用", initial: "初期", random: "合法ランダム", "trained-end": "学習終了点", issue60: "#60 最終試験方策" };
+const cohorts = {
+  "generated-validation": "直接生成・検証", "generated-test": "直接生成・独立最終テスト",
+  "issue60-stage-validation": "#60 試験単体・検証", "issue60-stage-test": "#60 試験単体・独立最終テスト",
+  "issue60-produce-validation": "#60 育成由来・検証", "issue60-produce-test": "#60 育成由来・独立最終テスト",
+};
 const statuses = { disabled: "設定で省略", missing: "欠損", replay_mismatch: "元評価と不一致" };
 
 function node(name, text) {
@@ -60,7 +65,7 @@ async function getIndex(id) {
 }
 
 function groupTitle(group) {
-  return [group.evaluation === "holdout" ? "独立最終テスト" : "検証",
+  return [cohorts[group.cohort] ?? (group.evaluation === "holdout" ? "独立最終テスト" : "検証"),
     cases[group.case] ?? group.case, group.checkpoint_steps === null ? null : format(group.checkpoint_steps) + " 行動",
     group.trial_count + " 件"].filter(Boolean).join(" · ");
 }
@@ -135,7 +140,8 @@ function selectPolicy() {
   $("training").replaceChildren(chart, table(["行動数", "学習秒", "学習エピソード", "検証平均", "評価秒"],
     checkpoints.map((c) => {
       const result = validation.find((g) => g.checkpoint_steps === c.steps)?.summary;
-      return [c.steps, c.training_seconds, c.episodes, result?.value?.mean, result?.seconds];
+      const steps = c.requested_steps === undefined ? c.steps : format(c.steps) + "（指定 " + format(c.requested_steps) + "）";
+      return [steps, c.training_seconds, c.episodes, result?.value?.mean, result?.seconds];
     })));
   selectSet();
   compare();
