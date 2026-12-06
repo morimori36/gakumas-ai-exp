@@ -3,9 +3,10 @@ const state = { root: null, index: null, url: null, group: null, selection: 0, p
 const dash = "—";
 const format = (value) => typeof value === "number" ? value.toLocaleString("ja-JP", { maximumFractionDigits: 4 }) : value ?? dash;
 const policyTitles = { lesson: "レッスン", midterm: "中間試験", final: "最終試験", produce: "育成" };
-const cases = { model: "保存点", selected: "採用", initial: "初期", random: "合法ランダム", "trained-end": "学習終了点", issue60: "#60 最終試験方策" };
+const cases = { model: "保存点", selected: "採用", initial: "初期", random: "合法ランダム", "trained-end": "学習終了点", issue60: "#60 最終試験方策", issue65: "A · #65 最終試験方策" };
 const cohorts = {
   "generated-validation": "直接生成・検証", "generated-test": "直接生成・独立最終テスト",
+  "generated-issue71-test": "#71 直接生成・独立テスト",
   "issue60-stage-validation": "#60 試験単体・検証", "issue60-stage-test": "#60 試験単体・独立最終テスト",
   "issue60-produce-validation": "#60 育成由来・検証", "issue60-produce-test": "#60 育成由来・独立最終テスト",
 };
@@ -52,7 +53,7 @@ function details(label, data, open = false) {
 }
 
 async function get(url) {
-  const response = await fetch(url);
+  const response = await fetch(url, { cache: "no-cache" });
   if (!response.ok) throw new Error("HTTP " + response.status);
   return response;
 }
@@ -119,7 +120,8 @@ function selectPolicy() {
   const checkpoints = (state.index.experiment?.training ?? []).filter((c) => c.policy === policy);
   const validation = groups.filter((g) => g.evaluation === "validation" && g.case === "model");
   const chart = node("figure");
-  const points = validation.filter((g) => Number.isFinite(g.summary?.value?.mean));
+  const points = validation.filter((g) => Number.isFinite(g.summary?.value?.mean))
+    .sort((a, b) => a.checkpoint_steps - b.checkpoint_steps);
   if (points.length > 1) {
     const maximumStep = Math.max(...points.map((g) => g.checkpoint_steps), 1);
     const values = points.map((g) => g.summary.value.mean);
@@ -165,7 +167,9 @@ async function compare() {
       for (const row of matched) rows.push([peer, [row.role, row.scale, row.case, format(row.steps)].filter(Boolean).join(" · "),
         row.mean, row.median]);
     }
-    const note = policy === "lesson" || policy === "midterm"
+    const sameTest = [state.index, index].every((item) => item?.sets?.some((g) => g.cohort === "generated-issue71-test"));
+    const note = sameTest ? "#71 独立テストの条件IDは共通です。試行の詳細で同一条件の各方策を比較できます。"
+      : policy === "lesson" || policy === "midterm"
       ? "詳細評価は学習目的値、従来の集計はステージ得点です。尺度も評価条件も異なります。"
       : "各実験の評価条件での参考比較です。試行間の対応差は計算しません。";
     $("comparison").append(node("p", note),
@@ -214,7 +218,7 @@ function renderTrials() {
   const query = $("filter").value.trim().toLowerCase(), result = $("result").value;
   const minimum = $("minimum").value === "" ? -Infinity : Number($("minimum").value);
   const rows = state.index.trials.filter((row) => (row.set_id ?? row.policy + "-" + row.evaluation) === state.group.set_id &&
-    [row.trial_id, row.failed_at, row.end_reason].join(" ").toLowerCase().includes(query) &&
+    [row.trial_id, row.condition_id, row.failed_at, row.end_reason].join(" ").toLowerCase().includes(query) &&
     (!result || (row.passed === undefined ? "unknown" : String(row.passed)) === result) &&
     (minimum === -Infinity || row.value >= minimum));
   const order = $("sort").value;
@@ -223,14 +227,34 @@ function renderTrials() {
     if (b.value == null) return -1;
     return order === "low" ? a.value - b.value : b.value - a.value;
   });
-  $("trials").replaceChildren(table(["試行", "評価値", "得点", "合否", "失敗・終了理由", "詳細"],
+  $("trials").replaceChildren(table(["試行", "条件ID", "評価値", "得点", "合否", "失敗・終了理由", "詳細"],
     rows.map((row) => {
       const button = node("button", "表示");
       button.setAttribute("aria-label", row.trial_id + " を表示");
       button.addEventListener("click", () => showTrial(row));
-      return [row.trial_id, row.value, row.score, row.passed == null ? dash : row.passed ? "合格" : "不合格",
+      return [row.trial_id, row.condition_id, row.value, row.score, row.passed == null ? dash : row.passed ? "合格" : "不合格",
         row.failed_at ?? row.end_reason, row.path ? button : statuses[row.status] ?? "欠損"];
     })));
+}
+
+async function showMatchedTrial(row, request) {
+  if (row.cohort !== "generated-issue71-test") return;
+  const panel = node("section");
+  panel.append(node("h3", "同一条件 · " + row.condition_id));
+  $("play-body").prepend(panel);
+  try {
+    const ids = Object.keys(state.root.trace_indexes).filter((id) => id.startsWith("phase-9-hakken-hand-"));
+    const indexes = await Promise.all(ids.map((id) => id === state.index.experiment_id
+      ? state.index : getIndex(id).then((loaded) => loaded.index)));
+    if (request !== state.playback) return;
+    const matches = indexes.flatMap((index) => index.trials
+      .filter((trial) => trial.condition_id === row.condition_id)
+      .map((trial) => [trial.case === "selected" ? index.experiment.title : cases[trial.case], trial.score,
+        trial.rank, trial.passed == null ? dash : trial.passed ? "合格" : "不合格"]));
+    panel.append(table(["方策", "得点", "順位", "合否"], matches));
+  } catch (error) {
+    if (request === state.playback) panel.append(node("p", "比較データを取得できません · " + error.message));
+  }
 }
 
 async function showTrial(row) {
@@ -250,6 +274,7 @@ async function showTrial(row) {
         log.experiment_id !== state.index.experiment_id) throw new Error("未対応のスキーマまたは試行IDの不一致");
     $("play-status").textContent = "";
     showEvents(log);
+    await showMatchedTrial(row, request);
   } catch (error) {
     if (request !== state.playback) return;
     const retry = node("button", "再試行");
