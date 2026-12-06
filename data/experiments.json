@@ -2,7 +2,9 @@
   "schema_version": 2,
   "trace_indexes": {
     "phase-9-hakken-specialists": "traces/phase-9-hakken-specialists/index.json",
-    "phase-9-hakken-random-final": "traces/phase-9-hakken-random-final/index.json"
+    "phase-9-hakken-random-final": "traces/phase-9-hakken-random-final/index.json",
+    "phase-9-hakken-hand-permuted": "traces/phase-9-hakken-hand-permuted/index.json",
+    "phase-9-hakken-hand-shared": "traces/phase-9-hakken-hand-shared/index.json"
   },
   "updated_at": "2026-12-02T01:34:01+00:00",
   "experiments": [
